@@ -1,179 +1,165 @@
-# Introduction to RL Boy Project
+# MiniLoong 青龙 Mini · RL-Boy 强化小子
 
-Feishu Link：
-https://hcn64ij2s2xr.feishu.cn/wiki/EKkhwVXq4ip1C3ks36fc7MlInZg?from=from_copylink
+> 全栈开源的小型人形机器人：22 自由度、80cm 身高，跑得通端到端 RL 步态 + VLA 操作，整机以 3D 打印件与碳纤维板为主，适合教育与二次开发。
 
+[![Version](https://img.shields.io/badge/version-v1.3.0-red)](https://gitcode.com/openloong/MiniLoong/releases)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![DOF](https://img.shields.io/badge/DOF-22-orange)]()
+[![Height](https://img.shields.io/badge/height-55cm-lightgrey)]()
 
-**RL-Boy Reinforcement Kid** is a small-sized open-source robot project and a full-stack open-source scaled-down humanoid robot project. Centered around running end-to-end reinforcement learning algorithms, it has 22 degrees of freedom, including waist, hands, and head. Among small-sized robots, it fully possesses the ability to run end-to-end reinforcement learning algorithms and imitation learning algorithms. Meanwhile, due to having upper limbs, it can also run open-source software packages related to VLA operations. Reinforcement Kid has a 1-degree-of-freedom head and an OLED screen, so it can display expressions well, and combined with AI models, it can implement dialogue and interactive actions.
-
-## Features of the Reinforcement Kid:
-1. **Ultra-small size and high degree of freedom:** The enhanced small robot has 22 degrees of freedom, with a rotatable waist and head, but is only 55 cm tall.
-2. **End-to-end network drive:** The reinforcement agent can implement the RL deep reinforcement learning algorithm, while the upper limb can implement operations by running the VLA model, thus realizing the development of the cerebellum-cerebrum fusion algorithm.
-3. **Open source of whole-link power builder:** In addition to open-sourcing robot mechanical design and BOM diagram materials, the robot's upper and lower computer software, as well as the onnx model deployment framework, have been open-sourced. The model deployment framework is fully synchronized with isacc and sim2sim scripts.
-4. **Provide remote control equipment:** Provide servo-based dual-arm remote control software that can meet the data acquisition requirements for controlling and supporting the upper limbs and waist of the robot.
-
-## Basic Performance of the Reinforcement Kid:
-
-| **Degree of Freedom** | **Control System**       | **Reinforcement Learning**       | **Embodied Operation**       | **Facial Interaction**       | **Remote Control Operation**       |
-|-----------------------|--------------------------|----------------------------------|-----------------------------|------------------------------|------------------------------------|
-| 1 head,1 at the waist,Single Arm 4 + 1,Gripper5 reps per leg| Compatible with Raspberry Pi, Odroid, Coolpi, Chips such as RDK Sweet Potato | Open-source reinforcement learning algorithms support standing, stable walking, and accurate URDF, enabling Zero-Shot transfer| Can run upper limb operation algorithms and open-source typical small models such as ACT and DP | The robot's face uses ESP32, which can run the AI Xiaozhi software to implement facial expressions and voice Agent conversations | The robot's face uses ESP32, which can run the AI Xiaozhi software to implement facial expressions and voice Agent conversations  | Provides a control device for an isomorphic dual-arm robot, enabling data acquisition of the robot's dual arms |
+<img width="271.5" height="362" alt="mini粉白打招呼 - 副本" src="https://github.com/user-attachments/assets/1d984843-03c1-4811-8f57-eff28227e9eb" />
 
 
-The BOM of the Reinforcement Kid is mainly composed of 3D printing materials and carbon fiber sheets, which facilitates DIY and processing:
-<td> <img src="https://github.com/golaced/RL_Boy/blob/master/RL_Boy_image/1.png"></td>
 
-## BOM List
-### Components and Prices (RMB):
+---
 
-| Project               | Attribute               | Link                                                                 | Unit Price |
-|-----------------------|-------------------------|----------------------------------------------------------------------|------------|
-| Router                | Black 1 Network Port + PFC Antenna | [Link](https://item.taobao.com/item.htm?id=636099840850)            | 82         |
-| Handle                | 100mm Spacing Curved    | [Link](https://detail.tmall.com/item.htm?id=649810911512)           | 12.5       |
-| Battery               | 6s1865: 24v7ah Rectangle / 38-70-110mm | [Link](https://item.taobao.com/item.htm?id=620559361552)            | 199        |
-| DCDC (12V)            | 12V                     | [Link](https://item.taobao.com/item.htm?id=601763884843)            | 42         |
-| DCDC (5V)             | 5V                      | [Link](https://item.taobao.com/item.htm?id=601763884843)            | 42         |
-| 6006 Motor            | 4                       | [Link](https://item.taobao.com/item.htm?id=816922353459)            | 799        |
-| 8006 Motor            | 6                       | [Link](https://item.taobao.com/item.htm?id=815097170248)            | 1009       |
-| 3507 Motor            | 8                       | Consult Damiao                                                     | 300        |
-| Robot Main Controller | 1 piece                 | [Link](https://item.taobao.com/item.htm?id=643604114830)            | 899        |
-| Jumper Conversion Module | USB 2.0 Female Socket to DIP | [Link](https://detail.tmall.com/item.htm?id=520458685405)           | 15         |
-| Power Distribution Board | 1 piece                 | See below for details                                              | 200        |
-| Carbon Fiber Cutting  | 1 set                   | See below for details                                              | Inquiry    |
-| Aluminum alloy processing | 1 set                   | See below for details                                              | Inquiry    |
-| 3D Printing          | 1 set                   | See below for details                                              | Inquiry    |
-| TF Card              | 1 x 64G                 | [Link](https://detail.tmall.com/item.htm?id=44499258098)            | 32         |
-| USB Camera           | 2 pieces                | [Link](https://item.taobao.com/item.htm?id=647516320352)            | 134        |
-| JetsonNano           | Single main board + TF card (Optional) | [Link](https://detail.tmall.com/item.htm?id=608609593274)          | 1119       |
-| IMU                  | 1                       | [Link](https://item.taobao.com/item.htm?id=852758654977)            | 164        |
-| High-performance IMU | 1                       | [Link](https://detail.tmall.com/item.htm?id=671044026458)           | 900        |
-| IMU Serial Port Conversion Cable | 1                       | [Link](https://item.taobao.com/item.htm?id=647516320352)            | 40         |
-| OLED                 | 1                       | [Link](https://item.taobao.com/item.htm?id=567986384172)            | 32         |
-| Network Cable        | 3 (Length: 0.15m)       | [Link](https://item.taobao.com/item.htm?id=744136764912)            | 6.8        |
-| Remote Control 1     | 1 piece (Bat 2 Black [High-end Model] with Vibration) | [Link](https://detail.tmall.com/item.htm?id=38896089959)           | 77         |
-| Remote Control 2     | 1 piece (ESP32 OmniTele) | Produced according to the materials                                | 600        |
-| Arm Cuff            | Black Large (Adult Plus Size) [(33cm long x 20cm wide)] 2 pieces | [Link](https://item.taobao.com/item.htm?id=683955453468)           | 13         |
-| Foot Cushioning      | 15 thick and 40 wide    | [Link](https://detail.tmall.com/item.htm?id=740214426088)           | 11         |
-| Air Switch          | Single 32A              | [Link](https://buyertrade.taobao.com/trade/detail/tradeSnap.htm?tradeID=1931951103334788577) | 31         |
-| Network Port Conversion | Shielded D-Type Straight Through Socket (1 Piece) | [Link](https://detail.tmall.com/item.htm?id=674427182363)          | 20.8       |
-| Step-down Module    | 5V/12V                  | [Link](https://item.taobao.com/item.htm?id=544179516749)            | 23         |
-| Brushless Servo     | 2 pieces (SCS40 Optional) | [Link](https://item.taobao.com/item.htm?id=561810277224)            | 386        |
-| Steering Gear SCS125 | 1 piece (Upgradable to 40 to improve head flexibility) (Optional) | [Link](https://item.taobao.com/item.htm?id=648615972680)           | 85         |
-| Steering Gear Driver Board (Optional) | 1                       | [Link](https://item.taobao.com/item.htm?id=560546097733)            | 45         |
+## 最新版本 v1.3.0
 
-### Screws and Nuts
+> **2026-11-30 发布** · [📦 Release 详情](https://gitcode.com/openloong/MiniLoong/releases/tag/v1.3.0) · [⬇️ 下载完整资料包](https://gitcode.com/openloong/MiniLoong/releases/download/v1.3.0/MiniLoong_v1.3.0.zip)（377.6 MB） · [全部版本](https://gitcode.com/openloong/MiniLoong/releases)
 
-| Screw Type       | Link                                                                 | Number | Usefulness                          |
-|------------------|----------------------------------------------------------------------|--------|-------------------------------------|
-| M3*6            | [Link](https://detail.tmall.com/item.htm?id=635430936636)            | 20     | Top motor installation              |
-| M3*6            | Same as above                                                       | 10     | Roll motor fixed aluminum alloy     |
-| M4*8            | Same as above                                                       | 10     | Roll motor fixed aluminum alloy     |
-| M4*8            | Same as above                                                       | 10     | Thigh aluminum alloy roll motor     |
-| M4*8            | Same as above                                                       | 10     | Thigh aluminum alloy thigh motor    |
-| M3*6            | Same as above                                                       | 28     | Thigh Carbon Plate                  |
-| M3*10           | Same as above                                                       | 6      | Thigh Carbon Plate and Support      |
-| M4*6            | Same as above                                                       | 10     | Lower leg carbon plate, lower leg motor |
-| M3*10           | Same as above                                                       | 8      | Shin Carbon Plate and Support       |
-| M3*6            | Same as above                                                       | 10     | Ankle Motor and Carbon Plate        |
-| M3*8            | Same as above                                                       | 12     | Ankle Motor and Foot End            |
-| M3*15           | Same as above                                                       | 8      | Upper and lower frames and supports |
-| M3*10           | Same as above                                                       | 6      | Battery Compartment                 |
-| M5*15           | Same as above                                                       | 4      | Bottom Support                      |
-| M3*12           | Same as above                                                       | 2      | Battery top fixing                  |
-| M3*10           | Same as above                                                       | 4      | Battery side fixed                  |
-| M3*6            | Same as above                                                       | 4      | Main control carbon plate support   |
-| M3*8            | Same as above                                                       | 4      | Power supply board fixed            |
-| M2.5 Aluminum Column * 12 | [Link](https://item.taobao.com/item.htm?id=521616041424) | 4      | Main Control Carrier Board Support  |
-| M2.5*5          | [Link](https://item.taobao.com/item.htm?id=521623593151)            | 4      | Main Control Carrier Board          |
-| M2.5*10         | Same as above                                                       | 4      | Bottom of the main control carrier board |
-| M3*12           | Same as above                                                       | 4      | JetsonNano                          |
-| M3*10           | Same as above                                                       | 8      | Router Servo Driver                 |
-| M4*15           | Same as above                                                       | 10     | Head servo fixed                    |
-| M3*8            | Same as above                                                       | 15     | Head Servo                          |
-| M3 nut self-locking | [Link](https://item.taobao.com/item.htm?id=9558815975)              | Summation | -                                  |
+本次发布青龙 Mini v1.3 的完整软硬件资料，包含整机机械结构、硬件电气原理，以及「运动控制 / 硬件抽象 / 上位接口」三层软件。
 
-### Cables
+| 发布项 | 内容 | 仓库位置 |
+| --- | --- | --- |
+| 整机机械结构 | STEP 总装（下半身全自由度）、URDF | `三维模型/` |
+| 硬件电气原理 | 主控 / 调试 / 下载 / ExtCAN / 电源板 PcbDoc + BOM | `硬件电路板开源资料/` |
+| 运动控制 | 训练、sim2sim、策略导出全链路 | `训练代码/OmniBotCtrl/` |
+| 硬件抽象 | 板上 Linux 控制程序（含 14 自由度参数组） | `下位机代码/Linux/` |
+| 上位接口 | OCU 遥控上位机与参数 | `上位机/OmniBotHmi/` |
+| 可执行成品 | 已编译的 control / hardware / mission / navigation 任务 | `稳定版本/V1.0/Tinker/` |
 
-| Type               | Link                                                                 | Number |
-|--------------------|----------------------------------------------------------------------|--------|
-| USB Cable 5CM      | [Link](https://item.taobao.com/item.htm?id=641806749737)            | 1      |
-| XT-CAN Line       | [Link](https://item.taobao.com/item.htm?id=761445347736)            | 4      |
-| Red and Black Power Extension Cord 16AW | [Link](https://item.taobao.com/item.htm?id=597502950509)            | 2 meters |
-| XT30 Female Connector 16AW | [Link](https://item.taobao.com/item.htm?id=598407253999)            | 8      |
-| XT30 Male Connector 16AW | [Link](https://item.taobao.com/item.htm?id=598407253999)            | 8      |
-| 4P 2.0 Line       | [Link](https://item.taobao.com/item.htm?id=520551443113)            | 6      |
-| 4P 1.25 wire 20cm | [Link](https://item.taobao.com/item.htm?id=588775918268)            | 4      |
-| Double-ended 10cm 4p Coplanar | [Link](https://detail.tmall.com/item.htm?id=550579148901)          | 2      |
-| Double-ended 10cm 4p Off-plane | [Link](https://item.taobao.com/item.htm?id=588775918268)           | 2      |
-| DC Head 0.1m       | [Link](https://detail.tmall.com/item.htm?id=598354258377)           | 2      |
-
- <td> <img src="https://github.com/golaced/RL_Boy/blob/master/RL_Boy_image/2.png?raw=true" ></td>
- 
-## Software Version Update
-
-### Method for updating firmware to V1.0:
-1. Updated the new URDF to be consistent with the actual robot in fidelity.
-2. Optimized the training software architecture.
-3. Updated the hardware design and added different head solutions.
-4. Embedded software updated to OmniRobLabV1.0.
-
-### Configuration Instructions:
-1. **Router Name:** Tinker-2.4G-ID Number, **Password:** 11111111.
-2. **HMI Host Computer Configuration for STM32 Board:** Connect the Core and Extcan circuit boards via USB, complete the motor reverse checkbox and motor type selection according to the configuration diagram, and each motor completes CAN_ID configuration through its own Dami host computer:
-
-### Left Leg (Type: STM32-Core CAN1)
-
-| Brushless Motor | Type | CAN ID Number |
-|-----------------|------|---------------|
-| Deflection      | 6006 | 1             |
-| Side Exhibition | 8006 | 2             |
-| Thigh           | 8006 | 3             |
-| Calf            | 8006 | 4             |
-| Sole            | 6006 | 5             |
-| Waist           | 6006 | 6             |
-| Head Heading    | 3507 | 7             |
-
-### Right Leg (Type: STM32-Core CAN2)
-
-| Brushless Motor | Type | CAN ID Number |
-|-----------------|------|---------------|
-| Deflection      | 6006 | 1             |
-| Side Exhibition | 8006 | 2             |
-| Thigh           | 8006 | 3             |
-| Calf            | 8006 | 4             |
-| Sole            | 6006 | 5             |
-
-### Left Arm (Type: STM32-Core CAN1)
-
-| Brushless Motor | Type | CAN ID Number |
-|-----------------|------|---------------|
-| Motor 1         | 3507 | 1             |
-| Motor 2         | 3507 | 2             |
-| Motor 3         | 3507 | 3             |
-| Motor 4         | 3507 | 4             |
-
-### Right Arm (Type: STM32-Core CAN2)
-
-| Brushless Motor | Type | CAN ID Number |
-|-----------------|------|---------------|
-| Motor 1         | 3507 | 1             |
-| Motor 2         | 3507 | 2             |
-| Motor 3         | 3507 | 3             |
-| Motor 4         | 3507 | 4             |
-
-
-Configure the core STM32 of the HMI interface as follows:
-
-<td> <img src="https://github.com/golaced/RL_Boy/blob/master/RL_Boy_image/3.png?raw=true" ></td>
-Configure the core ExtCan of the HMI interface as follows:
-<td> <img src="https://github.com/golaced/RL_Boy/blob/master/RL_Boy_image/4.png?raw=true" ></td>
-3.Update STM32 firmware:
-2025/7/14
-[extcan.hex]
-4.Update the firmware and parameters of the ODroid control software package: Update the software of the Odroid internal system via WinSCP
-5.Modify rc.local to ensure the correct operation of the self-starting script:
+**资产校验**
 
 ```
-bash
+MiniLoong_v1.3.0.zip
+sha256: f39c11812f0b725e1904d43f93e5dd425b37a5cb30903b403f3238a7034eb410
+size:   377.6 MB
+```
+
+> ⚠️ 机械 / 电气大文件只随 Release 资产分发，`git clone` 拿不到完整资料。需要实物复刻请下载上面的 zip。
+
+**历史版本**
+
+| 版本 | 时间 | 说明 |
+| --- | --- | --- |
+| v1.3.0 | 2026-11-30 | 完整软硬件资料整合发布 |
+| v1.2.0 | 2026-11-17 | 与 v1.3.0 指向同一提交，以资产差异为主 |
+| v1.0.0 | 2025-12-17 | 首个公开版本：URDF 对齐实机、训练架构重构、新增头部方案、嵌入式升级 OmniRobLab V1.0 |
+
+
+---
+
+## 目录
+
+- [最新版本 v1.3.0](#最新版本-v130)
+- [项目简介](#项目简介)
+- [仓库结构](#仓库结构)
+- [快速开始](#快速开始)
+  - [路线 A：纯仿真（零硬件，x86_64）](#路线-a纯仿真零硬件x86_64)
+  - [路线 B：实机运行（ARM64）](#路线-b实机运行arm64)
+  - [路线 C：训练自己的策略](#路线-c训练自己的策略)
+- [硬件资料](#硬件资料)
+- [整机配置](#整机配置)
+- [已知问题](#已知问题)
+- [技术文档](#技术文档)
+- [许可证](#许可证)
+
+---
+
+## 项目简介
+
+RMiniLoong，中文名「青龙 Mini」是一个小型开源机器人项目，也是一台全栈开源的小型人形机器人。它以跑通端到端强化学习算法为核心，拥有 22 个自由度，包含腰部、双臂与头部。
+
+在小尺寸机器人中，它同时具备跑端到端 RL 与模仿学习算法的能力；因为带双臂，还能直接跑 ACT、Diffusion Policy 等开源 VLA 操作模型，实现「小脑 + 大脑」融合开发。头部 1 自由度配合 OLED 屏可以表达情绪，接上 AI 模型即可做对话与交互动作。
+
+**核心特性**
+
+1. **超小体积、高自由度**：22 自由度，腰与头可转动，身高仅 80cm。
+2. **端到端网络驱动**：下肢跑 RL 深度强化学习，上肢跑 VLA 模型完成操作任务。
+3. **全链路开源**：机械设计、BOM、上下位机软件、ONNX 部署框架全部开源，部署框架与 Isaac、sim2sim 脚本完全同步。
+4. **配套遥操作设备**：提供基于舵机的同构双臂遥操作软件，可满足上肢与腰部的数据采集需求。
+
+**整机参数**
+
+| 自由度 | 控制系统 | 强化学习 | 具身操作 | 面部交互 | 遥操作 |
+| --- | --- | --- | --- | --- | --- |
+| 头部 1 + 腰部 1 + 单臂 4 + 夹爪 1 + 每腿 5（合计 22） | 兼容树莓派、Odroid、Coolpi、RDK 地瓜等 | 开源 RL 算法支持站立与稳定行走，URDF 精度高，可 Zero-Shot 迁移 | 可跑 ACT、DP 等开源小型操作模型 | 面部采用 ESP32，可跑小智 AI 实现表情与语音 Agent 对话 | 提供同构双臂控制设备，支持双臂数据采集 |
+
+
+---
+
+## 仓库结构
+
+```
+MiniLoong/
+├── 三维模型/                 # 机械：STEP 总装 + 网盘链接
+├── 硬件电路板开源资料/        # 电气：PcbDoc 与板级 BOM
+├── 硬件接线图/               # 整机接线图
+├── BOM表/                    # 采购清单 PDF
+├── 下位机代码/               # 硬件抽象层
+│   └── Linux/
+│       ├── control_task2/    # 控制主程序（Param_Lite14/Taitan14/Tinker14 参数组）
+│       └── lib_files/        # 依赖库
+├── 上位机/                   # 上位接口层
+│   └── OmniBotHmi/           # OCU 参数、标定参考图
+├── 训练代码/                 # 运动控制层
+│   └── OmniBotCtrl/          # 训练 / sim2sim / 策略导出
+├── 稳定版本/                 # 已编译可执行成品
+│   └── V1.0/Tinker/          # control / hardware / mission / navigation + Model + Param
+├── RL_Boy_image/             # README 配图
+└── LICENSE                   # Apache-2.0
+```
+
+三层软件与目录的对应关系：
+
+| 层 | 目录 | 运行位置 | 职责 |
+| --- | --- | --- | --- |
+| 运动控制 | `训练代码/OmniBotCtrl` | PC（训练）/ 板载（推理） | 策略训练、sim2sim 验证、模型导出 |
+| 硬件抽象 | `下位机代码/Linux` + `稳定版本` | 板载 Linux（Odroid / Jetson 等） | 关节 CAN 收发、IMU 读取、状态上报 |
+| 上位接口 | `上位机/OmniBotHmi` | 手机 / PC | 遥控指令下发、参数配置、状态可视化 |
+
+---
+
+## 快速开始
+
+### 路线 A：纯仿真（零硬件，x86_64）
+
+**环境要求**：Ubuntu 20.04+ / x86_64 / Python 3.8。
+
+```bash
+# 1. 克隆
+git clone https://gitcode.com/openloong/MiniLoong.git
+cd MiniLoong/训练代码/OmniBotCtrl
+
+# 2. 依赖
+conda create -n miniloong python=3.8 -y && conda activate miniloong
+pip install torch numpy scipy tqdm mujoco mujoco_viewer
+
+# 3. 跑 sim2sim（Tinker 机型）
+python sim2sim_tinker.py --load_model ./modelt.pt
+```
+
+带地形版本：
+
+```bash
+python sim2sim_tinker.py --load_model ./modelt.pt --terrain
+```
+
+其他机型对应 `sim2sim_tinymal.py`、`sim2sim_taitan.py`；`sim2sim_tinker_xd.py` 为头部方案变体。
+
+
+### 路线 B：实机运行（ARM64）
+
+**环境要求**：板载计算单元（Odroid / Jetson 等 ARM64 Linux）+ 已烧录 STM32 固件 + 与上位机同网段。
+
+```bash
+# 1. 上传稳定版可执行与参数到板子（WinSCP 或 scp 均可）
+scp -r 稳定版本/V1.0/Tinker/* odroid@<板子IP>:/home/odroid/Tinker/
+
+# 2. 在板子上自启动（写入 rc.local）
+```
+
+```bash
 sleep 5
 sudo /home/odroid/Tinker/hardware_task_tinker2 &
 sleep 1
@@ -183,8 +169,138 @@ sudo /home/odroid/Tinker/navigation_task_tinker2 &
 sleep 1
 ```
 
-Hardware Wiring Diagram:
- <td> <img src="https://github.com/golaced/RL_Boy/blob/master/RL_Boy_image/5.png?raw=true" ></td>
+### 路线 C：训练自己的策略
+
+```bash
+cd 训练代码/OmniBotCtrl
+
+# 1. 训练（需 Isaac Gym + NVIDIA GPU）
+#    先在 global_config.py 设置 ROBOT_SEL / GAIT_SEL
+python train.py
+
+# 2. 回放并导出策略（先改 global_config.py 的 PLAY_DIR 指向自己的 checkpoint）
+python play.py
+
+# 3. 导出部署库
+python pt2onnx.py     # → ONNX
+python pt2tvm.py      # → TVM 可执行库
+```
+
+---
+
+## 硬件资料
+
+| 资料 | 位置 | 说明 |
+| --- | --- | --- |
+| 整机三维模型 | `三维模型/整机下半身 - urdf全自由度.STEP` | 下半身全自由度 STEP |
+| 完整模型网盘 | `三维模型/三维模型百度云下载地址.txt` | 含上半身与打印件 |
+| 采购清单 | `BOM表/RL_Boy.pdf` | 完整 BOM，含型号与价格 |
+| 主板 / 调试板 / 下载板 / ExtCAN / 电源板 | `硬件电路板开源资料/*.PcbDoc` | 原理图与 PCB |
+| 板级物料 | `硬件电路板开源资料/*.xls` | corev1 / corev2 / debugV2 / extcan |
+| 整机接线图 | `硬件接线图/硬件接线图.png` | 电源与 CAN 走线 |
+
+<img src="硬件接线图/硬件接线图.png" width="720" alt="硬件接线图">
+
+整机 BOM 以 3D 打印件与碳纤维板为主，便于 DIY 与加工。主要器件（完整清单见 `BOM表/RL_Boy.pdf`）：
+
+| 器件 | 型号 / 规格 | 数量 | 单价（元） |
+| --- | --- | --- | --- |
+| 关节电机 6006 | 大扭矩无刷 | 4 | 799 |
+| 关节电机 8006 | 大扭矩无刷 | 6 | 1009 |
+| 关节电机 3507 | 达妙 | 8 | 300 |
+| 机器人主控 | — | 1 | 899 |
+| 高性能 IMU | — | 1 | 900 |
+| 电池 | 6S 24V 7Ah（38-70-110mm） | 1 | 199 |
+| 路由器 | 单网口 + PFC 天线 | 1 | 82 |
+| OLED | — | 1 | 32 |
+| USB 摄像头 | — | 2 | 134 |
+| 分电板 | — | 1 | 200 |
+| 碳纤维切割件 / 铝合金加工件 / 3D 打印件 | — | 各 1 套 | 询价 |
+
+---
+
+## 整机配置
+
+### 网络
+
+- Wi-Fi 名称：`Tinker-2.4G-<编号>`
+- 默认密码：`11111111`（**上机前请务必修改**）
+
+### 电机 CAN ID
+
+**左腿**（STM32-Core CAN1）
+
+| 关节 | 电机型号 | CAN ID |
+| --- | --- | --- |
+| 髋侧摆 | 6006 | 1 |
+| 髋外展 | 8006 | 2 |
+| 大腿 | 8006 | 3 |
+| 小腿 | 8006 | 4 |
+| 踝 | 6006 | 5 |
+| 腰部 | 6006 | 6 |
+| 头部偏航 | 3507 | 7 |
+
+**右腿**（STM32-Core CAN2）
+
+| 关节 | 电机型号 | CAN ID |
+| --- | --- | --- |
+| 髋侧摆 | 6006 | 1 |
+| 髋外展 | 8006 | 2 |
+| 大腿 | 8006 | 3 |
+| 小腿 | 8006 | 4 |
+| 踝 | 6006 | 5 |
+
+**左臂 / 右臂**（CAN1 / CAN2，3507）
+
+| 关节 | 电机型号 | CAN ID |
+| --- | --- | --- |
+| 肩 1 | 3507 | 1 |
+| 肩 2 | 3507 | 2 |
+| 肘 | 3507 | 3 |
+| 腕 | 3507 | 4 |
+
+### 上位机配置
+
+通过 USB 连接 Core 与 ExtCAN 板，按配置图勾选电机反向与电机型号，各电机用达妙上位机单独写入 CAN_ID。
+
+- HMI Core 配置参考：<img src="RL_Boy_image/3.png" width="420" alt="HMI Core 配置">
+- HMI ExtCAN 配置参考：<img src="RL_Boy_image/4.png" width="420" alt="HMI ExtCAN 配置">
+
+### 固件升级
+
+1. STM32 固件：`extcan.hex`（2025-07-14 版）。<!-- TODO(维护者)：补充固件文件在仓库内的实际路径 -->
+2. 板载系统与参数：通过 WinSCP 覆盖 Odroid 内 `/home/odroid/Tinker/`。
+3. 修改 `rc.local` 保证自启动顺序（见路线 B）。
+
+---
+
+## 已知问题
+
+1. **`global_config.py` 的 `PLAY_DIR` 是作者本机绝对路径**，训练回放前必须改成自己的 checkpoint 路径。
+2. **仓库未附 `modelt.pt`**，仿真前需确认权重来源（见路线 A 的 TODO）。
+3. **图片外链依赖上游 GitHub 仓库**：本仓库已提供 `RL_Boy_image/`，README 请使用本地相对路径，避免上游变动导致图片失效。
+4. **`update1.sh` / `update2.sh` 含明文 IP 与密码**，仅作示例，请勿直接用于生产网络。
+5. 仓库内混有 `__pycache__`、`MUJOCO_LOG.TXT`、`wandb/` 等运行产物，可按需清理。
+
+---
+
+## 技术文档
+
+完整图文教程、装配指导、固件升级说明维护在飞书知识库：
+
+- 📘 [RL-Boy 项目介绍（飞书）](https://hcn64ij2s2xr.feishu.cn/wiki/EKkhwVXq4ip1C3ks36fc7MlInZg)
 
 
+---
+
+## 许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 开源。商用请保留版权与许可声明。
+
+
+---
+
+## 致谢
+
+感谢 OpenLoong 开源社区与所有提交 Issue、PR 的开发者。如果这个项目对你有帮助，欢迎 Star ⭐ 与提交 PR。
 
