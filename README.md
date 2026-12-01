@@ -1,11 +1,11 @@
-# MiniLoong 青龙 Mini · RL-Boy 强化小子
+# MiniLoong · 青龙 Mini 
 
 > 全栈开源的小型人形机器人：22 自由度、80cm 身高，跑得通端到端 RL 步态 + VLA 操作，整机以 3D 打印件与碳纤维板为主，适合教育与二次开发。
 
 [![Version](https://img.shields.io/badge/version-v1.3.0-red)](https://gitcode.com/openloong/MiniLoong/releases)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![DOF](https://img.shields.io/badge/DOF-22-orange)]()
-[![Height](https://img.shields.io/badge/height-55cm-lightgrey)]()
+[![Height](https://img.shields.io/badge/height-80cm-lightgrey)]()
 
 <img width="271.5" height="362" alt="mini粉白打招呼 - 副本" src="https://github.com/user-attachments/assets/1d984843-03c1-4811-8f57-eff28227e9eb" />
 
