@@ -440,14 +440,6 @@ python pt2tvm.py      # → TVM 可执行库
 4. **`update1.sh` / `update2.sh` 含明文 IP 与密码**，仅作示例，请勿直接用于生产网络。
 5. 仓库内混有 `__pycache__`、`MUJOCO_LOG.TXT`、`wandb/` 等运行产物，可按需清理。
 
----
-
-### 原版技术文档
-
-完整图文教程、装配指导、固件升级说明维护在飞书知识库：
-
-- 📘 [RL-Boy 项目介绍（飞书）](https://hcn64ij2s2xr.feishu.cn/wiki/EKkhwVXq4ip1C3ks36fc7MlInZg)
-
 
 ---
 
