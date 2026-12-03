@@ -1,0 +1,3 @@
+boot_tag=20261130_060253_bc5f47621
+kernel=5.10.18-rt32-odroid-arm64
+exe_dir=/home/odroid/omni_nano

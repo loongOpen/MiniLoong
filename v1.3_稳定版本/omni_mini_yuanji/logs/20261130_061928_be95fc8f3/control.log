@@ -1,0 +1,1669 @@
+[URDF Model] Contructed
+--Load Robot Yaml--
+Loaded YAML files from:
+  /home/odroid/omni_mini_yuanji/Param/param_robot.yaml
+  /home/odroid/omni_mini_yuanji/Param/param_gait.yaml
+robotwb::use_usb_imu=3
+MAX_SPD_X=0.600000 MAX_SPD_Y=0.500000 MAX_SPD_RAD=30.000000
+param kp loading...
+param kd loading...
+param stiff loading...
+param servo_imp loading...
+param reset loading...
+param qmax loading...
+param qmin loading...
+param q_servo_init loading...
+param q_servo_off loading...
+param servo loading...
+robotwb.type==TinkerV3
+IMU att fix bias is:P=0.000000 R=0.000000 Y=0.000000
+RL_Modle_load_test MINI
+onnx input [0] obs          elems=44     shape=1 44 
+onnx input [1] est_h_in     elems=256    shape=1 1 256 
+onnx input [2] act_h_in     elems=256    shape=1 1 256 
+onnx input [3] est_c_in     elems=256    shape=1 1 256 
+onnx input [4] act_c_in     elems=256    shape=1 1 256 
+onnx output[0] actions      elems=10     shape=1 10 
+onnx output[1] est_h_out    elems=256    shape=1 1 256 
+onnx output[2] act_h_out    elems=256    shape=1 1 256 
+onnx output[3] est_c_out    elems=256    shape=1 1 256 
+onnx output[4] act_c_out    elems=256    shape=1 1 256 
+onnx init ok: Model_LAB/Trot_2/policy.onnx (5 in / 5 out)
+RL_Modle_load_test pass| vmc_all.net_run_dt1=0.020000  vmc_all.rl_gait_duty=0.500000 vmc_all.action_scale=0.250000
+OmniRobHub-Controller Onnx!
+Control::Memory Hardware attached at 0xffff98c80000
+Control::Memory Control attached at 0xffff98c7f000
+VMC Param Initing!!!!!!!
+Robot::vmc_param_init
+Param Setting::MAX_PIT=0.000000 MAX_ROL=0.000000 MAX_YAW=31.500000
+--Load Robot Yaml--
+IO Thread using high-priority scheduler!
+OT-S::sys_dt=32.523418
+Control::Memory Hardware Link=0!!!
+Loaded YAML files from:
+  /home/odroid/omni_mini_yuanji/Param/param_robot.yaml
+  /home/odroid/omni_mini_yuanji/Param/param_gait.yaml
+robotwb::use_usb_imu=3
+MAX_SPD_X=0.600000 MAX_SPD_Y=0.500000 MAX_SPD_RAD=30.000000
+param kp loading...
+param kd loading...
+param stiff loading...
+param servo_imp loading...
+param reset loading...
+param qmax loading...
+param qmin loading...
+param q_servo_init loading...
+param q_servo_off loading...
+param servo loading...
+robotwb.type==TinkerV3
+IMU att fix bias is:P=0.000000 R=0.000000 Y=0.000000
+RL_Modle_load_test MINI
+onnx input [0] obs          elems=44     shape=1 44 
+onnx input [1] est_h_in     elems=256    shape=1 1 256 
+onnx input [2] act_h_in     elems=256    shape=1 1 256 
+onnx input [3] est_c_in     elems=256    shape=1 1 256 
+onnx input [4] act_c_in     elems=256    shape=1 1 256 
+onnx output[0] actions      elems=10     shape=1 10 
+onnx output[1] est_h_out    elems=256    shape=1 1 256 
+onnx output[2] act_h_out    elems=256    shape=1 1 256 
+onnx output[3] est_c_out    elems=256    shape=1 1 256 
+onnx output[4] act_c_out    elems=256    shape=1 1 256 
+onnx init ok: Model_LAB/Trot_2/policy.onnx (5 in / 5 out)
+RL_Modle_load_test pass| vmc_all.net_run_dt1=0.020000  vmc_all.rl_gait_duty=0.500000 vmc_all.action_scale=0.250000
+OT-C::sys_dt=32.522984
+OT-C::sys_dt=0.017937
+Control::Memory Navigaition Link=0!!!
+OT-C::sys_dt=0.005577
+OT-C::sys_dt=0.006126
+OT-C::sys_dt=0.012012
+Motor Initing.....1 1
+Motor Initing Done All!!
+Gait Machine Active!
+Activate Gait_Stand_RC!!
+ST height=0.000000
+RL::Activate!
+--Load Robot Yaml--
+Loaded YAML files from:
+  /home/odroid/omni_mini_yuanji/Param/param_robot.yaml
+  /home/odroid/omni_mini_yuanji/Param/param_gait.yaml
+robotwb::use_usb_imu=3
+MAX_SPD_X=0.600000 MAX_SPD_Y=0.500000 MAX_SPD_RAD=30.000000
+param kp loading...
+param kd loading...
+param stiff loading...
+param servo_imp loading...
+param reset loading...
+param qmax loading...
+param qmin loading...
+param q_servo_init loading...
+param q_servo_off loading...
+param servo loading...
+robotwb.type==TinkerV3
+IMU att fix bias is:P=0.000000 R=0.000000 Y=0.000000
+RL_Modle_load_test MINI
+onnx input [0] obs          elems=44     shape=1 44 
+onnx input [1] est_h_in     elems=256    shape=1 1 256 
+onnx input [2] act_h_in     elems=256    shape=1 1 256 
+onnx input [3] est_c_in     elems=256    shape=1 1 256 
+onnx input [4] act_c_in     elems=256    shape=1 1 256 
+onnx output[0] actions      elems=10     shape=1 10 
+onnx output[1] est_h_out    elems=256    shape=1 1 256 
+onnx output[2] act_h_out    elems=256    shape=1 1 256 
+onnx output[3] est_c_out    elems=256    shape=1 1 256 
+onnx output[4] act_c_out    elems=256    shape=1 1 256 
+onnx init ok: Model_LAB/Trot_2/policy.onnx (5 in / 5 out)
+RL_Modle_load_test pass| vmc_all.net_run_dt1=0.020000  vmc_all.rl_gait_duty=0.500000 vmc_all.action_scale=0.250000
+RL:loaded start=1
+RL:: Model file: Model_LAB/Trot_2/policy.onnx  modified: 2026-10-23 06:33:09
+action scales:1.00,1.00,2.00,2.00,2.00,1.00,1.00,2.00,2.00,2.00
+1:Start Trot initialization!
+onnx input [0] obs          elems=44     shape=1 44 
+onnx input [1] est_h_in     elems=256    shape=1 1 256 
+onnx input [2] act_h_in     elems=256    shape=1 1 256 
+onnx input [3] est_c_in     elems=256    shape=1 1 256 
+onnx input [4] act_c_in     elems=256    shape=1 1 256 
+onnx output[0] actions      elems=10     shape=1 10 
+onnx output[1] est_h_out    elems=256    shape=1 1 256 
+onnx output[2] act_h_out    elems=256    shape=1 1 256 
+onnx output[3] est_c_out    elems=256    shape=1 1 256 
+onnx output[4] act_c_out    elems=256    shape=1 1 256 
+onnx init ok: Model_LAB/Trot_2/policy.onnx (5 in / 5 out)
+Initialization finished!
+RL:: Model policy=1 RELOADED successfully, type=2!
+ARM:: pose(deg) L=[2.0 10.0 0.0 70.0] R=[-2.0 -10.0 -0.0 70.0] | swing=22.0 deg scale=[1.00 0.00 0.00 0.70] legsign=1 flt=0.80Hz
+ARM:: swing src = joint 1 (id_list[1]), ref=15.0 deg, lpf=2.0Hz
+OT-C::sys_dt=0.070351
+[GESTURE] start id=3 (1=shake-head 2=arm-dance 3=handshake-L 4=arms-up) raw(A=0 B=0 X=1 Y=0)
+OT-C::sys_dt=0.022713
+OT-C::sys_dt=0.005661
+GEST:: id=3 seg=-1 t=0.30 L=[-16.4 21.9 10.0 39.6] R=[1.8 -8.6 0.0 56.0]
+[GESTURE] stop  id=3 total=0.48s
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005013
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005318
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.13 swing=-2.9 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005074
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.13 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005226
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.13 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005211
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.13 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005058
+OT-C::sys_dt=0.005119
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.14 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005043
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005257
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.14 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005074
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005180
+OT-C::sys_dt=0.005089
+OT-C::sys_dt=0.005089
+OT-C::sys_dt=0.005196
+OT-C::sys_dt=0.005295
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005013
+OT-C::sys_dt=0.005089
+ARM:: leg_dev(j1)=-1.7 deg sig=-0.12 swing=-2.7 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-0.6 deg sig=-0.08 swing=-1.7 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005058
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005119
+ARM:: leg_dev(j1)=-5.1 deg sig=-0.31 swing=-6.9 deg ref=15
+OT-C::sys_dt=0.005165
+ARM:: leg_dev(j1)=-4.3 deg sig=-0.19 swing=-4.2 deg ref=15
+OT-C::sys_dt=0.005028
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=4.5 deg sig=0.20 swing=4.4 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005264
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-1.5 deg sig=-0.19 swing=-4.2 deg ref=15
+OT-C::sys_dt=0.005592
+ARM:: leg_dev(j1)=-4.8 deg sig=-0.31 swing=-6.8 deg ref=15
+OT-C::sys_dt=0.005112
+ARM:: leg_dev(j1)=-1.3 deg sig=-0.03 swing=-0.6 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005058
+ARM:: leg_dev(j1)=1.0 deg sig=0.16 swing=3.5 deg ref=15
+OT-C::sys_dt=0.005150
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=4.8 deg sig=0.17 swing=3.7 deg ref=15
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.4 deg sig=-0.16 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005386
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-3.6 deg sig=-0.25 swing=-5.4 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.9 deg sig=-0.05 swing=-1.2 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=0.5 deg sig=0.14 swing=3.0 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=5.3 deg sig=0.27 swing=6.0 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.23 swing=-5.1 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-4.2 deg sig=-0.29 swing=-6.3 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005493
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005295
+ARM:: leg_dev(j1)=-4.7 deg sig=-0.24 swing=-5.3 deg ref=15
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-1.3 deg sig=0.03 swing=0.8 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=4.6 deg sig=0.23 swing=5.1 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=0.4 deg sig=-0.07 swing=-1.5 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005203
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-5.5 deg sig=-0.34 swing=-7.4 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-3.3 deg sig=-0.13 swing=-2.8 deg ref=15
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-0.3 deg sig=0.13 swing=2.8 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=6.2 deg sig=0.29 swing=6.3 deg ref=15
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-3.4 deg sig=-0.28 swing=-6.2 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-3.0 deg sig=-0.22 swing=-4.9 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.5 deg sig=-0.11 swing=-2.4 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=2.7 deg sig=0.16 swing=3.6 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=5.8 deg sig=0.22 swing=4.7 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.20 swing=-4.5 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-4.8 deg sig=-0.25 swing=-5.6 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.5 deg sig=-0.04 swing=-0.9 deg ref=15
+OT-C::sys_dt=0.005356
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-0.4 deg sig=0.18 swing=4.0 deg ref=15
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=3.1 deg sig=0.07 swing=1.4 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-0.4 deg sig=-0.13 swing=-2.9 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-4.0 deg sig=-0.27 swing=-6.0 deg ref=15
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.07 swing=-1.5 deg ref=15
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=1.9 deg sig=0.26 swing=5.7 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005295
+ARM:: leg_dev(j1)=6.5 deg sig=0.36 swing=8.0 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=1.3 deg sig=-0.06 swing=-1.3 deg ref=15
+OT-C::sys_dt=0.005920
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.006805
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.19 swing=-4.1 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-5.1 deg sig=-0.24 swing=-5.2 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-0.7 deg sig=0.09 swing=2.0 deg ref=15
+ARM:: leg_dev(j1)=6.8 deg sig=0.38 swing=8.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=0.9 deg sig=-0.06 swing=-1.4 deg ref=15
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-3.0 deg sig=-0.23 swing=-5.0 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-4.6 deg sig=-0.27 swing=-5.9 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005264
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-3.6 deg sig=-0.14 swing=-3.1 deg ref=15
+ARM:: leg_dev(j1)=-0.9 deg sig=0.05 swing=1.1 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=4.3 deg sig=0.23 swing=5.1 deg ref=15
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=2.2 deg sig=-0.01 swing=-0.2 deg ref=15
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.17 swing=-3.8 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005264
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-4.4 deg sig=-0.19 swing=-4.2 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=2.4 deg sig=0.23 swing=5.0 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=1.2 deg sig=-0.07 swing=-1.6 deg ref=15
+OT-C::sys_dt=0.005478
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005203
+ARM:: leg_dev(j1)=-1.7 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005203
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005112
+ARM:: leg_dev(j1)=-3.7 deg sig=-0.19 swing=-4.1 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-1.5 deg sig=0.03 swing=0.6 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=6.4 deg sig=0.34 swing=7.4 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=1.0 deg sig=-0.02 swing=-0.4 deg ref=15
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=-4.4 deg sig=-0.29 swing=-6.5 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-1.5 deg sig=-0.06 swing=-1.3 deg ref=15
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=4.7 deg sig=0.28 swing=6.2 deg ref=15
+OT-C::sys_dt=0.005203
+ARM:: leg_dev(j1)=0.8 deg sig=-0.05 swing=-1.2 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-4.8 deg sig=-0.32 swing=-6.9 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005325
+ARM:: leg_dev(j1)=-3.1 deg sig=-0.11 swing=-2.4 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005142
+ARM:: leg_dev(j1)=-0.9 deg sig=0.10 swing=2.2 deg ref=15
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=5.1 deg sig=0.20 swing=4.3 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005234
+ARM:: leg_dev(j1)=-1.2 deg sig=-0.17 swing=-3.8 deg ref=15
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005173
+ARM:: leg_dev(j1)=-4.1 deg sig=-0.25 swing=-5.5 deg ref=15
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=-0.0 deg sig=0.11 swing=2.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005112
+ARM:: leg_dev(j1)=7.1 deg sig=0.34 swing=7.4 deg ref=15
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=3.9 deg sig=0.12 swing=2.6 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005463
+ARM:: leg_dev(j1)=-1.1 deg sig=-0.13 swing=-2.8 deg ref=15
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-4.5 deg sig=-0.23 swing=-5.1 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.2 deg sig=0.03 swing=0.7 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=5.3 deg sig=0.33 swing=7.3 deg ref=15
+OT-C::sys_dt=0.005325
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=4.2 deg sig=0.12 swing=2.7 deg ref=15
+OT-C::sys_dt=0.005630
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-3.3 deg sig=-0.28 swing=-6.1 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005234
+OT-C::sys_dt=0.005203
+ARM:: leg_dev(j1)=-4.7 deg sig=-0.21 swing=-4.6 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-0.3 deg sig=0.09 swing=1.9 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=6.8 deg sig=0.49 swing=10.7 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=0.6 deg sig=-0.07 swing=-1.6 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-3.3 deg sig=-0.22 swing=-4.9 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.07 swing=-1.5 deg ref=15
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=1.5 deg sig=0.23 swing=5.1 deg ref=15
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=3.5 deg sig=0.08 swing=1.9 deg ref=15
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-3.4 deg sig=-0.25 swing=-5.6 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-3.8 deg sig=-0.16 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=0.1 deg sig=0.06 swing=1.2 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=1.5 deg sig=0.22 swing=4.9 deg ref=15
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005203
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.007034
+OT-C::sys_dt=0.005554
+ARM:: leg_dev(j1)=3.6 deg sig=0.30 swing=6.5 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.006424
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005524
+ARM:: leg_dev(j1)=4.1 deg sig=0.24 swing=5.3 deg ref=15
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=3.2 deg sig=0.22 swing=4.9 deg ref=15
+OT-C::sys_dt=0.005112
+ARM:: leg_dev(j1)=3.5 deg sig=0.12 swing=2.6 deg ref=15
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=4.2 deg sig=0.17 swing=3.8 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=0.7 deg sig=-0.06 swing=-1.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-4.3 deg sig=-0.31 swing=-6.8 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-4.8 deg sig=-0.21 swing=-4.6 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005249
+ARM:: leg_dev(j1)=-0.2 deg sig=0.10 swing=2.2 deg ref=15
+OT-C::sys_dt=0.005142
+ARM:: leg_dev(j1)=3.1 deg sig=0.08 swing=1.8 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-1.1 deg sig=-0.15 swing=-3.3 deg ref=15
+ARM:: leg_dev(j1)=-5.1 deg sig=-0.30 swing=-6.6 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.7 deg sig=-0.06 swing=-1.4 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005203
+ARM:: leg_dev(j1)=1.8 deg sig=0.31 swing=6.7 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=7.3 deg sig=0.37 swing=8.1 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005234
+ARM:: leg_dev(j1)=-2.4 deg sig=-0.22 swing=-4.9 deg ref=15
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-3.1 deg sig=-0.23 swing=-5.1 deg ref=15
+OT-C::sys_dt=0.005356
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-3.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.6 deg sig=-0.06 swing=-1.4 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-0.4 deg sig=0.05 swing=1.1 deg ref=15
+OT-C::sys_dt=0.005203
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.0 deg sig=0.02 swing=0.4 deg ref=15
+OT-C::sys_dt=0.005356
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-0.5 deg sig=0.03 swing=0.6 deg ref=15
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-0.3 deg sig=0.07 swing=1.5 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005463
+ARM:: leg_dev(j1)=-0.6 deg sig=0.04 swing=0.8 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=0.6 deg sig=0.16 swing=3.5 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=3.9 deg sig=0.26 swing=5.7 deg ref=15
+OT-C::sys_dt=0.005173
+ARM:: leg_dev(j1)=-0.6 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005325
+ARM:: leg_dev(j1)=1.6 deg sig=0.01 swing=0.2 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005325
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005234
+ARM:: leg_dev(j1)=-3.1 deg sig=-0.25 swing=-5.4 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005539
+ARM:: leg_dev(j1)=-3.4 deg sig=-0.23 swing=-5.0 deg ref=15
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.08 swing=-1.8 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005234
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=0.1 deg sig=0.10 swing=2.3 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=3.9 deg sig=0.12 swing=2.7 deg ref=15
+ARM:: leg_dev(j1)=-0.8 deg sig=-0.13 swing=-2.9 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.20 swing=-4.4 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-3.3 deg sig=-0.16 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.8 deg sig=-0.02 swing=-0.5 deg ref=15
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-1.1 deg sig=0.04 swing=0.9 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005356
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005173
+ARM:: leg_dev(j1)=0.1 deg sig=0.08 swing=1.7 deg ref=15
+OT-C::sys_dt=0.005112
+ARM:: leg_dev(j1)=2.7 deg sig=0.24 swing=5.4 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=4.9 deg sig=0.22 swing=4.9 deg ref=15
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=0.1 deg sig=-0.10 swing=-2.2 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005203
+OT-C::sys_dt=0.005203
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.18 swing=-4.0 deg ref=15
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-2.9 deg sig=-0.19 swing=-4.1 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-2.8 deg sig=-0.17 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.8 deg sig=-0.10 swing=-2.2 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-1.9 deg sig=-0.03 swing=-0.7 deg ref=15
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-0.3 deg sig=0.06 swing=1.2 deg ref=15
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=1.1 deg sig=0.18 swing=3.9 deg ref=15
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=2.4 deg sig=0.25 swing=5.6 deg ref=15
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005173
+ARM:: leg_dev(j1)=4.9 deg sig=0.32 swing=7.1 deg ref=15
+OT-C::sys_dt=0.005264
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=4.7 deg sig=0.24 swing=5.3 deg ref=15
+OT-C::sys_dt=0.005630
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.007523
+OT-C::sys_dt=0.005585
+ARM:: leg_dev(j1)=2.8 deg sig=0.08 swing=1.7 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=1.0 deg sig=-0.03 swing=-0.7 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=0.7 deg sig=-0.03 swing=-0.8 deg ref=15
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=0.7 deg sig=-0.04 swing=-0.9 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.5 deg sig=-0.21 swing=-4.6 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005264
+ARM:: leg_dev(j1)=-2.8 deg sig=-0.20 swing=-4.3 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-1.4 deg sig=-0.05 swing=-1.1 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=2.9 deg sig=0.11 swing=2.5 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.020844
+OT-C::sys_dt=0.005463
+OT-C::sys_dt=0.007401
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.011627
+OT-C::sys_dt=0.005890
+OT-C::sys_dt=0.006805
+OT-C::sys_dt=0.006516
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=7.7 deg sig=0.39 swing=8.6 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.010330
+OT-C::sys_dt=0.007065
+OT-C::sys_dt=0.007248
+OT-C::sys_dt=0.005859
+OT-C::sys_dt=0.008179
+OT-C::sys_dt=0.005951
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=1.4 deg sig=-0.03 swing=-0.6 deg ref=15
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.3 deg sig=-0.20 swing=-4.3 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005173
+ARM:: leg_dev(j1)=-2.3 deg sig=-0.15 swing=-3.4 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-3.0 deg sig=-0.11 swing=-2.5 deg ref=15
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-0.3 deg sig=0.04 swing=0.9 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-0.2 deg sig=0.08 swing=1.7 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=2.8 deg sig=0.34 swing=7.5 deg ref=15
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=3.4 deg sig=0.09 swing=1.9 deg ref=15
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-0.3 deg sig=-0.11 swing=-2.3 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005264
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-5.5 deg sig=-0.31 swing=-6.9 deg ref=15
+OT-C::sys_dt=0.005234
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-1.2 deg sig=-0.04 swing=-1.0 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005463
+ARM:: leg_dev(j1)=2.1 deg sig=0.31 swing=6.7 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-0.3 deg sig=-0.16 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-0.9 deg sig=-0.13 swing=-2.9 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-3.0 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005203
+ARM:: leg_dev(j1)=2.9 deg sig=0.21 swing=4.7 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=6.2 deg sig=0.27 swing=5.9 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005234
+ARM:: leg_dev(j1)=-5.1 deg sig=-0.31 swing=-6.8 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.5 deg sig=-0.12 swing=-2.6 deg ref=15
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-0.5 deg sig=0.00 swing=0.1 deg ref=15
+OT-C::sys_dt=0.005142
+ARM:: leg_dev(j1)=5.0 deg sig=0.39 swing=8.5 deg ref=15
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-0.2 deg sig=-0.11 swing=-2.5 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=-4.2 deg sig=-0.29 swing=-6.4 deg ref=15
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=-3.8 deg sig=-0.15 swing=-3.4 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005417
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005142
+ARM:: leg_dev(j1)=-0.6 deg sig=0.10 swing=2.2 deg ref=15
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-0.4 deg sig=-0.16 swing=-3.5 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=1.4 deg sig=-0.01 swing=-0.1 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005112
+ARM:: leg_dev(j1)=-3.4 deg sig=-0.25 swing=-5.6 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-3.8 deg sig=-0.22 swing=-4.9 deg ref=15
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-1.9 deg sig=-0.05 swing=-1.2 deg ref=15
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=4.2 deg sig=0.19 swing=4.1 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=2.3 deg sig=0.01 swing=0.2 deg ref=15
+OT-C::sys_dt=0.005264
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005234
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.21 swing=-4.6 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-3.7 deg sig=-0.16 swing=-3.6 deg ref=15
+ARM:: leg_dev(j1)=-1.2 deg sig=0.07 swing=1.5 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005142
+ARM:: leg_dev(j1)=5.7 deg sig=0.26 swing=5.7 deg ref=15
+ARM:: leg_dev(j1)=-1.4 deg sig=-0.16 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005463
+ARM:: leg_dev(j1)=-3.9 deg sig=-0.26 swing=-5.7 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-0.8 deg sig=-0.02 swing=-0.5 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005890
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=5.5 deg sig=0.28 swing=6.1 deg ref=15
+OT-C::sys_dt=0.005234
+OT-C::sys_dt=0.005264
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005234
+ARM:: leg_dev(j1)=-3.1 deg sig=-0.27 swing=-5.8 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005508
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005981
+ARM:: leg_dev(j1)=-4.4 deg sig=-0.24 swing=-5.4 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-1.5 deg sig=-0.04 swing=-0.8 deg ref=15
+OT-C::sys_dt=0.005417
+OT-C::sys_dt=0.007050
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=2.8 deg sig=0.26 swing=5.7 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005356
+ARM:: leg_dev(j1)=3.9 deg sig=0.11 swing=2.4 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.19 swing=-4.1 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-3.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=1.8 deg sig=0.22 swing=4.9 deg ref=15
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=5.2 deg sig=0.21 swing=4.7 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005142
+ARM:: leg_dev(j1)=-5.5 deg sig=-0.35 swing=-7.7 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.09 swing=-2.0 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-1.6 deg sig=-0.01 swing=-0.2 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005173
+ARM:: leg_dev(j1)=4.4 deg sig=0.29 swing=6.3 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=0.6 deg sig=-0.08 swing=-1.8 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005203
+ARM:: leg_dev(j1)=-5.0 deg sig=-0.30 swing=-6.7 deg ref=15
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005112
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-0.9 deg sig=-0.01 swing=-0.3 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=2.6 deg sig=0.30 swing=6.7 deg ref=15
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005020
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005051
+ARM:: leg_dev(j1)=4.3 deg sig=0.14 swing=3.1 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.5 deg sig=-0.23 swing=-5.0 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005249
+ARM:: leg_dev(j1)=-3.2 deg sig=-0.23 swing=-5.1 deg ref=15
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.07 swing=-1.6 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005402
+ARM:: leg_dev(j1)=1.9 deg sig=0.25 swing=5.6 deg ref=15
+OT-C::sys_dt=0.005142
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=4.0 deg sig=0.13 swing=2.8 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.7 deg sig=-0.20 swing=-4.4 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-3.3 deg sig=-0.20 swing=-4.5 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-1.3 deg sig=-0.03 swing=-0.6 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005249
+ARM:: leg_dev(j1)=2.5 deg sig=0.31 swing=6.9 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=3.2 deg sig=0.07 swing=1.4 deg ref=15
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005020
+ARM:: leg_dev(j1)=4.2 deg sig=0.15 swing=3.3 deg ref=15
+OT-C::sys_dt=0.005173
+OT-C::sys_dt=0.005051
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-1.1 deg sig=-0.16 swing=-3.4 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005081
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.17 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005081
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.9 deg sig=-0.17 swing=-3.7 deg ref=15
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-2.8 deg sig=-0.12 swing=-2.7 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.6 deg sig=-0.09 swing=-1.9 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-0.9 deg sig=-0.01 swing=-0.3 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=0.0 deg sig=0.14 swing=3.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005249
+ARM:: leg_dev(j1)=4.8 deg sig=0.33 swing=7.2 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=4.2 deg sig=0.15 swing=3.2 deg ref=15
+OT-C::sys_dt=0.005432
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=0.1 deg sig=-0.08 swing=-1.8 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005310
+ARM:: leg_dev(j1)=-2.4 deg sig=-0.21 swing=-4.6 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.18 swing=-3.9 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.14 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.4 deg sig=-0.04 swing=-0.9 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-0.5 deg sig=0.05 swing=1.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=0.9 deg sig=0.18 swing=4.0 deg ref=15
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=4.0 deg sig=0.30 swing=6.6 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005920
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-2.4 deg sig=-0.16 swing=-3.5 deg ref=15
+OT-C::sys_dt=0.005371
+ARM:: leg_dev(j1)=1.5 deg sig=0.08 swing=1.8 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-0.5 deg sig=-0.03 swing=-0.7 deg ref=15
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-0.6 deg sig=-0.05 swing=-1.0 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-3.3 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-2.8 deg sig=-0.10 swing=-2.2 deg ref=15
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.5 deg sig=-0.04 swing=-0.8 deg ref=15
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-0.5 deg sig=0.06 swing=1.2 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-0.4 deg sig=0.05 swing=1.0 deg ref=15
+OT-C::sys_dt=0.005310
+ARM:: leg_dev(j1)=-0.3 deg sig=0.06 swing=1.4 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005493
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=1.1 deg sig=0.13 swing=2.9 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=0.5 deg sig=0.06 swing=1.3 deg ref=15
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.10 swing=-2.1 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.8 deg sig=-0.07 swing=-1.4 deg ref=15
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=1.3 deg sig=-0.00 swing=-0.0 deg ref=15
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=1.6 deg sig=0.06 swing=1.2 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-0.2 deg sig=-0.08 swing=-1.7 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=0.3 deg sig=-0.04 swing=-0.9 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.3 deg sig=-0.18 swing=-3.9 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.19 swing=-4.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.4 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-3.2 deg sig=-0.16 swing=-3.5 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.3 deg sig=-0.12 swing=-2.7 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-3.1 deg sig=-0.18 swing=-4.0 deg ref=15
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-3.0 deg sig=-0.18 swing=-4.0 deg ref=15
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=0.0 deg sig=-0.06 swing=-1.3 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005432
+ARM:: leg_dev(j1)=-0.1 deg sig=-0.04 swing=-0.9 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005524
+ARM:: leg_dev(j1)=-1.4 deg sig=-0.11 swing=-2.4 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.9 deg sig=-0.12 swing=-2.7 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.3 deg sig=-0.08 swing=-1.8 deg ref=15
+OT-C::sys_dt=0.005432
+OT-C::sys_dt=0.005249
+ARM:: leg_dev(j1)=0.6 deg sig=0.17 swing=3.8 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=1.4 deg sig=0.17 swing=3.7 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=7.1 deg sig=0.39 swing=8.6 deg ref=15
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=1.0 deg sig=-0.02 swing=-0.4 deg ref=15
+ARM:: leg_dev(j1)=-3.5 deg sig=-0.16 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=2.0 deg sig=0.18 swing=4.0 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005463
+ARM:: leg_dev(j1)=7.3 deg sig=0.37 swing=8.1 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=4.3 deg sig=0.14 swing=3.0 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=0.9 deg sig=-0.03 swing=-0.7 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.19 swing=-4.2 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-2.6 deg sig=-0.21 swing=-4.6 deg ref=15
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-3.7 deg sig=-0.24 swing=-5.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-4.1 deg sig=-0.20 swing=-4.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-1.3 deg sig=-0.03 swing=-0.7 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=3.4 deg sig=0.22 swing=4.8 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=4.2 deg sig=0.14 swing=3.1 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-0.7 deg sig=-0.12 swing=-2.6 deg ref=15
+ARM:: leg_dev(j1)=-2.4 deg sig=-0.19 swing=-4.3 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-3.8 deg sig=-0.25 swing=-5.5 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-3.5 deg sig=-0.15 swing=-3.4 deg ref=15
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-1.3 deg sig=-0.03 swing=-0.6 deg ref=15
+OT-C::sys_dt=0.005463
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.007446
+OT-C::sys_dt=0.005676
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=0.6 deg sig=0.18 swing=4.0 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=4.8 deg sig=0.17 swing=3.7 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-0.9 deg sig=-0.13 swing=-2.8 deg ref=15
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-3.3 deg sig=-0.22 swing=-4.8 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.09 swing=-2.0 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-0.4 deg sig=0.11 swing=2.5 deg ref=15
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=3.5 deg sig=0.21 swing=4.6 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=2.6 deg sig=0.03 swing=0.7 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=1.0 deg sig=-0.04 swing=-0.9 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.7 deg sig=-0.21 swing=-4.7 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-3.9 deg sig=-0.26 swing=-5.7 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-2.8 deg sig=-0.17 swing=-3.6 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-0.9 deg sig=0.00 swing=0.1 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=2.2 deg sig=0.12 swing=2.6 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=4.8 deg sig=0.17 swing=3.6 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005402
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.4 deg sig=-0.18 swing=-3.9 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.3 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=-1.8 deg sig=-0.14 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005249
+ARM:: leg_dev(j1)=-1.0 deg sig=-0.09 swing=-2.0 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005463
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.14 swing=-3.0 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.8 deg sig=-0.12 swing=-2.7 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.7 deg sig=-0.11 swing=-2.5 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=-1.7 deg sig=-0.11 swing=-2.5 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.7 deg sig=-0.11 swing=-2.4 deg ref=15
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-1.8 deg sig=-0.12 swing=-2.5 deg ref=15
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-1.9 deg sig=-0.12 swing=-2.7 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-2.0 deg sig=-0.13 swing=-2.9 deg ref=15
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.14 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005371
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005585
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.14 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.14 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005463
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005981
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-2.1 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.14 swing=-3.1 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.14 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.14 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005493
+OT-C::sys_dt=0.005432
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005371
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005493
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005188
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.006165
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.007080
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005737
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005219
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005554
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005402
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005280
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005096
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005341
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005127
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005341
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005402
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.2 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005096
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005157
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005249
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005310
+OT-C::sys_dt=0.005066
+OT-C::sys_dt=0.005035
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005157
+OT-C::sys_dt=0.005005
+OT-C::sys_dt=0.005127
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005066
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005280
+OT-C::sys_dt=0.005188
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005005
+ARM:: leg_dev(j1)=-2.2 deg sig=-0.15 swing=-3.3 deg ref=15
+OT-C::sys_dt=0.005035
+OT-C::sys_dt=0.005219
+ARM:: leg_dev(j1)

@@ -1,0 +1,880 @@
+# diag init role=hardware mono_us=1810856382 wall_us=1796014172078956
+mono_us=1810871309 wall_us=1796014172093883 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=1810873007 wall_us=1796014172095581 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810873007 wall_us=1796014172095582 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810873008 wall_us=1796014172095582 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810873008 wall_us=1796014172095582 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810873008 wall_us=1796014172095583 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810873009 wall_us=1796014172095583 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810873009 wall_us=1796014172095583 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810874757 wall_us=1796014172097331 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810874757 wall_us=1796014172097332 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810874758 wall_us=1796014172097332 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810874758 wall_us=1796014172097333 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810876666 wall_us=1796014172099241 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810876667 wall_us=1796014172099242 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810876668 wall_us=1796014172099242 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810876668 wall_us=1796014172099243 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810878491 wall_us=1796014172101065 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810878491 wall_us=1796014172101066 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810878492 wall_us=1796014172101066 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810878492 wall_us=1796014172101067 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.014526 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1810882211 wall_us=1796014172104785 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.007202 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=1936548969 wall_us=1796014297771544 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000610 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=2068379833 wall_us=1796014429602408 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379834 wall_us=1796014429602408 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379834 wall_us=1796014429602409 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379835 wall_us=1796014429602409 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379835 wall_us=1796014429602409 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379835 wall_us=1796014429602409 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379835 wall_us=1796014429602410 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379835 wall_us=1796014429602410 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379836 wall_us=1796014429602410 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379836 wall_us=1796014429602410 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379836 wall_us=1796014429602410 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379836 wall_us=1796014429602411 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379837 wall_us=1796014429602411 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379837 wall_us=1796014429602412 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379838 wall_us=1796014429602412 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379838 wall_us=1796014429602412 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379838 wall_us=1796014429602412 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379838 wall_us=1796014429602413 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379838 wall_us=1796014429602413 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379839 wall_us=1796014429602413 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379839 wall_us=1796014429602413 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379839 wall_us=1796014429602414 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379839 wall_us=1796014429602414 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379840 wall_us=1796014429602414 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379840 wall_us=1796014429602414 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379840 wall_us=1796014429602414 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379840 wall_us=1796014429602415 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379840 wall_us=1796014429602415 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2068379841 wall_us=1796014429602415 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379841 wall_us=1796014429602415 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379841 wall_us=1796014429602415 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2068379841 wall_us=1796014429602416 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2136552098 wall_us=1796014497774672 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000488 loss_before=1.000488 loss_after=0.000000 flag=1 mono_since_exchange_us=1000567 en_before=0
+# diag init role=hardware mono_us=2192319427 wall_us=1796014553542002
+mono_us=2192337895 wall_us=1796014553560469 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2192339667 wall_us=1796014553562242 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192339668 wall_us=1796014553562242 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192339668 wall_us=1796014553562243 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192339669 wall_us=1796014553562243 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192339669 wall_us=1796014553562244 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192339670 wall_us=1796014553562244 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192339670 wall_us=1796014553562245 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192341733 wall_us=1796014553564307 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192341733 wall_us=1796014553564308 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192341734 wall_us=1796014553564308 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192341735 wall_us=1796014553564309 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192341760 wall_us=1796014553564334 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192353419 wall_us=1796014553575994 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192353420 wall_us=1796014553575994 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192353420 wall_us=1796014553575995 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192353421 wall_us=1796014553575995 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192355289 wall_us=1796014553577863 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192355289 wall_us=1796014553577864 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192355290 wall_us=1796014553577864 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2192355290 wall_us=1796014553577865 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2195345830 wall_us=1796014556568404 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000732 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=2217947266 wall_us=1796014579169840 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947266 wall_us=1796014579169841 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947267 wall_us=1796014579169841 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947267 wall_us=1796014579169842 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947268 wall_us=1796014579169843 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947269 wall_us=1796014579169843 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947269 wall_us=1796014579169843 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947269 wall_us=1796014579169843 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947269 wall_us=1796014579169844 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947270 wall_us=1796014579169844 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947270 wall_us=1796014579169844 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947270 wall_us=1796014579169844 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947270 wall_us=1796014579169845 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947271 wall_us=1796014579169845 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947271 wall_us=1796014579169845 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947271 wall_us=1796014579169845 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947271 wall_us=1796014579169846 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947272 wall_us=1796014579169846 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947272 wall_us=1796014579169846 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947272 wall_us=1796014579169847 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947273 wall_us=1796014579169847 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947273 wall_us=1796014579169847 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947273 wall_us=1796014579169847 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947273 wall_us=1796014579169848 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947273 wall_us=1796014579169848 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947274 wall_us=1796014579169848 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947274 wall_us=1796014579169848 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947274 wall_us=1796014579169849 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2217947275 wall_us=1796014579169849 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947275 wall_us=1796014579169849 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947275 wall_us=1796014579169849 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2217947276 wall_us=1796014579169850 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+# diag init role=hardware mono_us=2264379893 wall_us=1796014625602468
+mono_us=2264398621 wall_us=1796014625621195 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2264400885 wall_us=1796014625623459 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264400886 wall_us=1796014625623460 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264400886 wall_us=1796014625623461 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264400887 wall_us=1796014625623461 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264400887 wall_us=1796014625623461 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264400887 wall_us=1796014625623462 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264400888 wall_us=1796014625623462 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264402637 wall_us=1796014625625211 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264402637 wall_us=1796014625625212 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264402638 wall_us=1796014625625212 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264402638 wall_us=1796014625625213 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264411996 wall_us=1796014625634571 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264413843 wall_us=1796014625636418 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264413844 wall_us=1796014625636418 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264413844 wall_us=1796014625636419 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264413845 wall_us=1796014625636419 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264415635 wall_us=1796014625638210 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264415636 wall_us=1796014625638210 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264415636 wall_us=1796014625638210 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2264415636 wall_us=1796014625638211 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2266212800 wall_us=1796014627435375 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000732 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=2347425642 wall_us=1796014708648217 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425643 wall_us=1796014708648217 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425643 wall_us=1796014708648217 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425643 wall_us=1796014708648218 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425644 wall_us=1796014708648218 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425644 wall_us=1796014708648218 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425644 wall_us=1796014708648218 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425644 wall_us=1796014708648219 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425644 wall_us=1796014708648219 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425645 wall_us=1796014708648219 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425645 wall_us=1796014708648219 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425645 wall_us=1796014708648219 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425645 wall_us=1796014708648220 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425646 wall_us=1796014708648220 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425646 wall_us=1796014708648220 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425646 wall_us=1796014708648220 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425646 wall_us=1796014708648221 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425647 wall_us=1796014708648221 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425647 wall_us=1796014708648221 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425647 wall_us=1796014708648221 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425647 wall_us=1796014708648222 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425647 wall_us=1796014708648222 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425648 wall_us=1796014708648222 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425648 wall_us=1796014708648222 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425648 wall_us=1796014708648222 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425648 wall_us=1796014708648223 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425648 wall_us=1796014708648223 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425649 wall_us=1796014708648223 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2347425649 wall_us=1796014708648224 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425649 wall_us=1796014708648224 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425650 wall_us=1796014708648224 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2347425650 wall_us=1796014708648224 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+# diag init role=hardware mono_us=2614231612 wall_us=1796014975454187
+mono_us=2614250393 wall_us=1796014975472967 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2614252091 wall_us=1796014975474666 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614252092 wall_us=1796014975474666 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614252092 wall_us=1796014975474666 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614252093 wall_us=1796014975474667 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614252093 wall_us=1796014975474667 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614252093 wall_us=1796014975474668 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614252094 wall_us=1796014975474668 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614253915 wall_us=1796014975476489 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614253915 wall_us=1796014975476490 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614253916 wall_us=1796014975476490 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614253916 wall_us=1796014975476491 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614253941 wall_us=1796014975476516 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614265560 wall_us=1796014975488134 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614265560 wall_us=1796014975488135 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614265561 wall_us=1796014975488135 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614265561 wall_us=1796014975488136 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614267416 wall_us=1796014975489991 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614267417 wall_us=1796014975489991 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614267417 wall_us=1796014975489992 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2614267418 wall_us=1796014975489992 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2616487242 wall_us=1796014977709816 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000488 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=2716997889 wall_us=1796015078220464 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997890 wall_us=1796015078220464 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997890 wall_us=1796015078220464 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997890 wall_us=1796015078220465 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997891 wall_us=1796015078220465 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997891 wall_us=1796015078220465 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997891 wall_us=1796015078220466 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997891 wall_us=1796015078220466 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997892 wall_us=1796015078220466 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997892 wall_us=1796015078220466 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997892 wall_us=1796015078220466 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997892 wall_us=1796015078220466 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997892 wall_us=1796015078220467 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997893 wall_us=1796015078220467 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997893 wall_us=1796015078220467 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997893 wall_us=1796015078220467 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997893 wall_us=1796015078220468 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997893 wall_us=1796015078220468 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997894 wall_us=1796015078220468 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997894 wall_us=1796015078220468 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997894 wall_us=1796015078220468 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997895 wall_us=1796015078220469 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997895 wall_us=1796015078220469 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997895 wall_us=1796015078220470 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997895 wall_us=1796015078220470 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997896 wall_us=1796015078220470 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997896 wall_us=1796015078220470 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997896 wall_us=1796015078220470 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2716997896 wall_us=1796015078220471 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997897 wall_us=1796015078220471 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997897 wall_us=1796015078220471 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2716997897 wall_us=1796015078220471 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2731395818 wall_us=1796015092618392 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000488 loss_before=1.000244 loss_after=0.000000 flag=1 mono_since_exchange_us=1000358 en_before=0
+# diag init role=hardware mono_us=2746335648 wall_us=1796015107558223
+mono_us=2746354458 wall_us=1796015107577033 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2746356889 wall_us=1796015107579464 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746356890 wall_us=1796015107579464 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746356890 wall_us=1796015107579465 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746356891 wall_us=1796015107579465 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746356891 wall_us=1796015107579466 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746356892 wall_us=1796015107579467 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746356893 wall_us=1796015107579467 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746358780 wall_us=1796015107581355 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746358781 wall_us=1796015107581355 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746358782 wall_us=1796015107581356 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746358782 wall_us=1796015107581356 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746358804 wall_us=1796015107581378 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.018066 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746369897 wall_us=1796015107592472 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746369898 wall_us=1796015107592472 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746369898 wall_us=1796015107592473 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746369899 wall_us=1796015107592473 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746371678 wall_us=1796015107594252 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746371679 wall_us=1796015107594253 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746371679 wall_us=1796015107594253 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2746371679 wall_us=1796015107594254 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.010010 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2748113273 wall_us=1796015109335848 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000488 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=2783542985 wall_us=1796015144765560 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542986 wall_us=1796015144765560 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542986 wall_us=1796015144765561 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542987 wall_us=1796015144765561 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542987 wall_us=1796015144765561 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542987 wall_us=1796015144765561 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542987 wall_us=1796015144765562 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542987 wall_us=1796015144765562 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542988 wall_us=1796015144765562 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542988 wall_us=1796015144765562 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542988 wall_us=1796015144765562 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542988 wall_us=1796015144765562 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542988 wall_us=1796015144765563 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542989 wall_us=1796015144765563 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542989 wall_us=1796015144765563 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542989 wall_us=1796015144765564 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542990 wall_us=1796015144765564 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542990 wall_us=1796015144765564 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542990 wall_us=1796015144765564 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542990 wall_us=1796015144765565 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542990 wall_us=1796015144765565 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542991 wall_us=1796015144765565 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542991 wall_us=1796015144765565 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542991 wall_us=1796015144765565 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542991 wall_us=1796015144765566 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542991 wall_us=1796015144765566 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542992 wall_us=1796015144765566 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542992 wall_us=1796015144765566 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2783542992 wall_us=1796015144765566 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542992 wall_us=1796015144765567 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542992 wall_us=1796015144765567 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2783542993 wall_us=1796015144765567 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+# diag init role=hardware mono_us=2901932423 wall_us=1796015263154998
+mono_us=2901950547 wall_us=1796015263173122 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2901952703 wall_us=1796015263175278 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901952704 wall_us=1796015263175278 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901952704 wall_us=1796015263175279 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901952705 wall_us=1796015263175279 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901952705 wall_us=1796015263175279 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901952706 wall_us=1796015263175280 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901952706 wall_us=1796015263175280 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901954605 wall_us=1796015263177180 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901954606 wall_us=1796015263177180 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901954606 wall_us=1796015263177180 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901954607 wall_us=1796015263177181 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901954628 wall_us=1796015263177203 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.017578 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901966651 wall_us=1796015263189225 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901966652 wall_us=1796015263189226 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901966652 wall_us=1796015263189226 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901966653 wall_us=1796015263189227 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901968562 wall_us=1796015263191136 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901968562 wall_us=1796015263191136 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901968563 wall_us=1796015263191137 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2901968563 wall_us=1796015263191137 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.010498 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+# diag init role=hardware mono_us=2939496702 wall_us=1796015300719277
+mono_us=2939515755 wall_us=1796015300738329 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2939517706 wall_us=1796015300740280 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939517707 wall_us=1796015300740281 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939517707 wall_us=1796015300740282 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939517708 wall_us=1796015300740282 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939517708 wall_us=1796015300740283 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939517709 wall_us=1796015300740283 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939519547 wall_us=1796015300742122 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939519548 wall_us=1796015300742122 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939519548 wall_us=1796015300742122 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939519548 wall_us=1796015300742123 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939519549 wall_us=1796015300742123 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.018311 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939526812 wall_us=1796015300749387 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939530407 wall_us=1796015300752982 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939530408 wall_us=1796015300752982 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939530408 wall_us=1796015300752983 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939530409 wall_us=1796015300752983 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939532276 wall_us=1796015300754851 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939532277 wall_us=1796015300754851 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939532277 wall_us=1796015300754852 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2939532278 wall_us=1796015300754852 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+# diag init role=hardware mono_us=2961228798 wall_us=1796015322451372
+mono_us=2961237917 wall_us=1796015322460491 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2962910027 wall_us=1796015324132601 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000488 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=2995062676 wall_us=1796015356285251 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062677 wall_us=1796015356285251 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062677 wall_us=1796015356285251 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062677 wall_us=1796015356285252 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062678 wall_us=1796015356285252 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062678 wall_us=1796015356285252 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062678 wall_us=1796015356285252 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062678 wall_us=1796015356285253 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062678 wall_us=1796015356285253 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062679 wall_us=1796015356285253 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062711 wall_us=1796015356285285 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062711 wall_us=1796015356285285 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062711 wall_us=1796015356285285 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062711 wall_us=1796015356285286 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062712 wall_us=1796015356285286 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062712 wall_us=1796015356285286 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062712 wall_us=1796015356285287 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062712 wall_us=1796015356285287 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062713 wall_us=1796015356285287 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062713 wall_us=1796015356285287 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062714 wall_us=1796015356285288 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062714 wall_us=1796015356285288 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062714 wall_us=1796015356285288 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062714 wall_us=1796015356285289 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062714 wall_us=1796015356285289 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062715 wall_us=1796015356285289 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062719 wall_us=1796015356285294 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062719 wall_us=1796015356285294 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=2995062720 wall_us=1796015356285294 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062720 wall_us=1796015356285294 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062720 wall_us=1796015356285295 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=2995062721 wall_us=1796015356285295 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+# diag init role=hardware mono_us=3016721034 wall_us=1796015377943608
+mono_us=3016724181 wall_us=1796015377946756 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000488 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=3016736501 wall_us=1796015377959076 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=3016738275 wall_us=1796015377960850 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016738276 wall_us=1796015377960850 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016738276 wall_us=1796015377960851 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016738277 wall_us=1796015377960851 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016738277 wall_us=1796015377960851 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016738278 wall_us=1796015377960852 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016738278 wall_us=1796015377960852 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016740150 wall_us=1796015377962724 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016740150 wall_us=1796015377962725 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016740151 wall_us=1796015377962725 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016740176 wall_us=1796015377962750 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016740176 wall_us=1796015377962751 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016742105 wall_us=1796015377964679 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016742106 wall_us=1796015377964680 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016742106 wall_us=1796015377964681 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016742107 wall_us=1796015377964681 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016743827 wall_us=1796015377966401 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016743827 wall_us=1796015377966402 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016743828 wall_us=1796015377966402 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3016743828 wall_us=1796015377966403 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.015137 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3064128911 wall_us=1796015425351486 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128912 wall_us=1796015425351486 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128912 wall_us=1796015425351487 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128913 wall_us=1796015425351487 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128913 wall_us=1796015425351487 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128913 wall_us=1796015425351487 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128913 wall_us=1796015425351488 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128913 wall_us=1796015425351488 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128914 wall_us=1796015425351488 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128914 wall_us=1796015425351488 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128914 wall_us=1796015425351488 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128914 wall_us=1796015425351489 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128915 wall_us=1796015425351489 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128915 wall_us=1796015425351490 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128915 wall_us=1796015425351490 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128916 wall_us=1796015425351490 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128916 wall_us=1796015425351490 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128916 wall_us=1796015425351491 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128916 wall_us=1796015425351491 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128917 wall_us=1796015425351491 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128917 wall_us=1796015425351491 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128917 wall_us=1796015425351491 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128917 wall_us=1796015425351492 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128918 wall_us=1796015425351492 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128918 wall_us=1796015425351492 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128918 wall_us=1796015425351492 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128918 wall_us=1796015425351492 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128918 wall_us=1796015425351493 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3064128919 wall_us=1796015425351493 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128919 wall_us=1796015425351493 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128919 wall_us=1796015425351493 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3064128919 wall_us=1796015425351494 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+# diag init role=hardware mono_us=3078613028 wall_us=1796015439835603
+mono_us=3078627606 wall_us=1796015439850181 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=3078629349 wall_us=1796015439851923 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078629350 wall_us=1796015439851924 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078629350 wall_us=1796015439851924 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078629350 wall_us=1796015439851925 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078629351 wall_us=1796015439851926 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078629352 wall_us=1796015439851926 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078629352 wall_us=1796015439851927 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078631171 wall_us=1796015439853746 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078631172 wall_us=1796015439853746 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078631172 wall_us=1796015439853747 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078631173 wall_us=1796015439853747 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078631196 wall_us=1796015439853771 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078633090 wall_us=1796015439855665 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078633091 wall_us=1796015439855665 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078633092 wall_us=1796015439855666 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078633092 wall_us=1796015439855666 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078634940 wall_us=1796015439857514 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078634940 wall_us=1796015439857515 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078634941 wall_us=1796015439857515 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3078634941 wall_us=1796015439857516 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.014160 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3080747303 wall_us=1796015441969877 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000488 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=3117398687 wall_us=1796015478621261 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398687 wall_us=1796015478621262 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398688 wall_us=1796015478621262 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398688 wall_us=1796015478621263 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398688 wall_us=1796015478621263 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398689 wall_us=1796015478621263 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398689 wall_us=1796015478621263 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398689 wall_us=1796015478621263 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398689 wall_us=1796015478621264 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398689 wall_us=1796015478621264 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398690 wall_us=1796015478621264 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398690 wall_us=1796015478621264 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398690 wall_us=1796015478621265 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398691 wall_us=1796015478621265 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398691 wall_us=1796015478621265 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398691 wall_us=1796015478621265 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398691 wall_us=1796015478621266 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398691 wall_us=1796015478621266 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398692 wall_us=1796015478621266 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398692 wall_us=1796015478621266 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398692 wall_us=1796015478621267 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398692 wall_us=1796015478621267 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398693 wall_us=1796015478621267 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398693 wall_us=1796015478621267 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398693 wall_us=1796015478621267 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398693 wall_us=1796015478621268 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398693 wall_us=1796015478621268 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398694 wall_us=1796015478621268 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3117398694 wall_us=1796015478621268 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398694 wall_us=1796015478621269 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398694 wall_us=1796015478621269 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3117398695 wall_us=1796015478621269 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3127616736 wall_us=1796015488839311 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000488 loss_before=1.000244 loss_after=0.000000 flag=1 mono_since_exchange_us=1000032 en_before=0
+# diag init role=hardware mono_us=19197452 wall_us=1796014731561868
+mono_us=19209316 wall_us=1796014731573733 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=25033366 wall_us=1796014737397782 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000580 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30765794 wall_us=1796014743130211 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000572 loss_before=1.000282 loss_after=0.000000 flag=1 mono_since_exchange_us=1000283 en_before=0
+mono_us=32762717 wall_us=1796014745127133 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000587 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  # diag init role=hardware mono_us=19346806 wall_us=1796017058031462
+mono_us=19358484 wall_us=1796017058043140 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=25167762 wall_us=1796017063852417 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000580 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30906992 wall_us=1796017069591647 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000572 loss_before=1.000477 loss_after=0.000000 flag=1 mono_since_exchange_us=1000475 en_before=0
+mono_us=32900444 wall_us=1796017071585100 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000587 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+# diag init role=hardware mono_us=758788282 wall_us=1796017797472937
+mono_us=758801561 wall_us=1796017797486216 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=758804983 wall_us=1796017797489639 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.012756 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758816333 wall_us=1796017797500989 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758816335 wall_us=1796017797500990 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758816335 wall_us=1796017797500990 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758816335 wall_us=1796017797500991 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758819069 wall_us=1796017797503725 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758819069 wall_us=1796017797503725 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758819070 wall_us=1796017797503725 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=758819070 wall_us=1796017797503726 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.008850 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+# diag init role=hardware mono_us=843460799 wall_us=1796017882145455
+mono_us=843470596 wall_us=1796017882155251 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=843474016 wall_us=1796017882158671 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.009338 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=843474016 wall_us=1796017882158672 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.009338 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=852600800 wall_us=1796017891285456 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000549 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  # diag init role=hardware mono_us=18989897 wall_us=1796017937978398
+mono_us=19000382 wall_us=1796017937988884 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=19003417 wall_us=1796017937991919 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.009071 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=19003418 wall_us=1796017937991919 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.009071 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=19003418 wall_us=1796017937991919 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.009071 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=24819201 wall_us=1796017943807702 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000561 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30563764 wall_us=1796017949552266 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000572 loss_before=1.000383 loss_after=0.000000 flag=1 mono_since_exchange_us=1000382 en_before=0
+mono_us=32551770 wall_us=1796017951540272 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000553 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=50113799 wall_us=1796018048917158 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.008579 mono_dt=0.008580 wall_dt=79.823438 clk_jump=1 cnt=3872
+mono_us=50113946 wall_us=1796018048917304 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.008415 mono_dt=0.008415 wall_dt=79.823272 clk_jump=1 cnt=3867
+mono_us=50114314 wall_us=1796018048917673 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.008484 mono_dt=0.008484 wall_dt=79.823341 clk_jump=1 cnt=3852
+mono_us=50114501 wall_us=1796018048917860 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.008495 mono_dt=0.008496 wall_dt=79.823353 clk_jump=1 cnt=3844
+mono_us=50115335 wall_us=1796018048918694 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.009155 mono_dt=0.009154 wall_dt=79.824011 clk_jump=1 cnt=3834
+mono_us=50115511 wall_us=1796018048918869 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.009010 mono_dt=0.009010 wall_dt=79.823868 clk_jump=1 cnt=3793
+mono_us=50116125 wall_us=1796018048919483 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.009460 mono_dt=0.009460 wall_dt=79.824317 clk_jump=1 cnt=3868
+mono_us=50116963 wall_us=1796018048920322 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.009701 mono_dt=0.009707 wall_dt=79.824564 clk_jump=1 cnt=3892
+mono_us=50117144 wall_us=1796018048920503 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.009739 mono_dt=0.009738 wall_dt=79.824595 clk_jump=1 cnt=3888
+mono_us=50117348 wall_us=1796018048920707 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.009594 mono_dt=0.009596 wall_dt=79.824454 clk_jump=1 cnt=3883
+mono_us=50117694 wall_us=1796018048921053 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.009792 mono_dt=0.009788 wall_dt=79.824646 clk_jump=1 cnt=3826
+mono_us=50117837 wall_us=1796018048921196 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.009579 mono_dt=0.009583 wall_dt=79.824440 clk_jump=1 cnt=3887
+mono_us=50119078 wall_us=1796018048922437 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.009743 mono_dt=0.009744 wall_dt=79.824602 clk_jump=1 cnt=3865
+mono_us=50119213 wall_us=1796018048922572 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.009747 mono_dt=0.009746 wall_dt=79.824603 clk_jump=1 cnt=3865
+mono_us=50119560 wall_us=1796018048922919 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.009743 mono_dt=0.009744 wall_dt=79.824600 clk_jump=1 cnt=3842
+mono_us=50119712 wall_us=1796018048923071 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.009586 mono_dt=0.009583 wall_dt=79.824441 clk_jump=1 cnt=3842
+mono_us=50121079 wall_us=1796018048924438 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.009682 mono_dt=0.009682 wall_dt=79.824539 clk_jump=1 cnt=3881
+mono_us=50121418 wall_us=1796018048924777 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.009674 mono_dt=0.009677 wall_dt=79.824534 clk_jump=1 cnt=3881
+mono_us=50121751 wall_us=1796018048925110 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.009846 mono_dt=0.009843 wall_dt=79.824701 clk_jump=1 cnt=3863
+mono_us=50121916 wall_us=1796018048925275 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.009869 mono_dt=0.009864 wall_dt=79.824722 clk_jump=1 cnt=3869
+# diag init role=hardware mono_us=468569162 wall_us=1796018467372521
+mono_us=468582212 wall_us=1796018467385571 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=468597437 wall_us=1796018467400796 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=468597438 wall_us=1796018467400796 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=468597438 wall_us=1796018467400797 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=468597438 wall_us=1796018467400797 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=468599339 wall_us=1796018467402698 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=468599339 wall_us=1796018467402698 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=468599340 wall_us=1796018467402698 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=468599340 wall_us=1796018467402699 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.009613 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+# diag init role=hardware mono_us=537556362 wall_us=1796018536359721
+mono_us=537566345 wall_us=1796018536369703 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=537571468 wall_us=1796018536374827 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=537571468 wall_us=1796018536374827 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.009521 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=545604496 wall_us=1796018544407855 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000610 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=709684727 wall_us=1796018708488086 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684728 wall_us=1796018708488086 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684728 wall_us=1796018708488087 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684728 wall_us=1796018708488087 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684728 wall_us=1796018708488087 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684729 wall_us=1796018708488087 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684729 wall_us=1796018708488088 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684729 wall_us=1796018708488088 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684761 wall_us=1796018708488119 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684761 wall_us=1796018708488120 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684762 wall_us=1796018708488120 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684762 wall_us=1796018708488121 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684762 wall_us=1796018708488121 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684762 wall_us=1796018708488121 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684763 wall_us=1796018708488121 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684763 wall_us=1796018708488122 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684763 wall_us=1796018708488122 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684763 wall_us=1796018708488127 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684768 wall_us=1796018708488127 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684769 wall_us=1796018708488127 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684769 wall_us=1796018708488128 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684770 wall_us=1796018708488128 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684770 wall_us=1796018708488129 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684770 wall_us=1796018708488129 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684770 wall_us=1796018708488129 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684770 wall_us=1796018708488129 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684771 wall_us=1796018708488129 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684771 wall_us=1796018708488129 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=709684771 wall_us=1796018708488130 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684771 wall_us=1796018708488130 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684772 wall_us=1796018708488131 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=709684772 wall_us=1796018708488131 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+# diag init role=hardware mono_us=909617265 wall_us=1796018908420624
+mono_us=909630022 wall_us=1796018908433381 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=909633497 wall_us=1796018908436856 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.012268 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=909644759 wall_us=1796018908448118 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.008789 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=909644760 wall_us=1796018908448119 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.008789 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=909644760 wall_us=1796018908448119 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.008789 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=909647319 wall_us=1796018908450678 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.008789 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=909647320 wall_us=1796018908450679 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.008789 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+# diag init role=hardware mono_us=967857659 wall_us=1796018966661018
+mono_us=967867133 wall_us=1796018966670492 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=967870917 wall_us=1796018966674276 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.009033 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=978704511 wall_us=1796018977507870 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000610 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     # diag init role=hardware mono_us=18829616 wall_us=1796018573867542
+mono_us=18840596 wall_us=1796018573878522 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=24686650 wall_us=1796018579724575 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000580 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30441935 wall_us=1796018585479860 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000576 loss_before=1.000498 loss_after=0.000000 flag=1 mono_since_exchange_us=1000499 en_before=0
+mono_us=32436653 wall_us=1796018587474578 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000568 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=50103590 wall_us=1796019332341384 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.013447 mono_dt=0.013448 wall_dt=727.213316 clk_jump=1 cnt=3840
+mono_us=50103751 wall_us=1796019332341545 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.013287 mono_dt=0.013285 wall_dt=727.213154 clk_jump=1 cnt=3859
+mono_us=50103941 wall_us=1796019332341735 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.013298 mono_dt=0.013299 wall_dt=727.213168 clk_jump=1 cnt=3795
+mono_us=50104307 wall_us=1796019332342101 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.013531 mono_dt=0.013529 wall_dt=727.213398 clk_jump=1 cnt=3873
+mono_us=50104993 wall_us=1796019332342787 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.013470 mono_dt=0.013467 wall_dt=727.213335 clk_jump=1 cnt=3886
+mono_us=50105340 wall_us=1796019332343134 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.013634 mono_dt=0.013635 wall_dt=727.213503 clk_jump=1 cnt=3881
+mono_us=50105656 wall_us=1796019332343450 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.013638 mono_dt=0.013635 wall_dt=727.213503 clk_jump=1 cnt=3873
+mono_us=50105809 wall_us=1796019332343603 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.013603 mono_dt=0.013605 wall_dt=727.213473 clk_jump=1 cnt=3821
+mono_us=50106034 wall_us=1796019332343827 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.013649 mono_dt=0.013649 wall_dt=727.213517 clk_jump=1 cnt=3882
+mono_us=50107228 wall_us=1796019332345022 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.013649 mono_dt=0.013651 wall_dt=727.213520 clk_jump=1 cnt=3876
+mono_us=50107401 wall_us=1796019332345195 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.013641 mono_dt=0.013646 wall_dt=727.213513 clk_jump=1 cnt=3876
+mono_us=50107594 wall_us=1796019332345388 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.013657 mono_dt=0.013657 wall_dt=727.213526 clk_jump=1 cnt=3844
+mono_us=50107943 wall_us=1796019332345737 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.013649 mono_dt=0.013649 wall_dt=727.213518 clk_jump=1 cnt=3848
+mono_us=50109293 wall_us=1796019332347086 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.011856 mono_dt=0.011857 wall_dt=727.211725 clk_jump=1 cnt=3884
+mono_us=50109480 wall_us=1796019332347274 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.011906 mono_dt=0.011902 wall_dt=727.211770 clk_jump=1 cnt=3884
+mono_us=50109669 wall_us=1796019332347463 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.011742 mono_dt=0.011743 wall_dt=727.211611 clk_jump=1 cnt=3858
+mono_us=50109861 wall_us=1796019332347655 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.011787 mono_dt=0.011787 wall_dt=727.211656 clk_jump=1 cnt=3865
+mono_us=50111216 wall_us=1796019332349010 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.011730 mono_dt=0.011726 wall_dt=727.211594 clk_jump=1 cnt=3880
+mono_us=50111579 wall_us=1796019332349373 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.011757 mono_dt=0.011758 wall_dt=727.211626 clk_jump=1 cnt=3877
+mono_us=50111754 wall_us=1796019332349548 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.011761 mono_dt=0.011758 wall_dt=727.211627 clk_jump=1 cnt=3868
+                                                                                                                       # diag init role=hardware mono_us=18945965 wall_us=1796019568698766
+mono_us=18957286 wall_us=1796019568710087 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=24786725 wall_us=1796019574539526 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000530 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30526275 wall_us=1796019580279077 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000526 loss_before=1.000517 loss_after=0.000000 flag=1 mono_since_exchange_us=1000518 en_before=0
+mono_us=32524632 wall_us=1796019582277433 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000553 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=80257582 wall_us=1796019768336018 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.008293 mono_dt=0.008296 wall_dt=138.333930 clk_jump=1 cnt=7520
+mono_us=80257784 wall_us=1796019768336219 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.008347 mono_dt=0.008351 wall_dt=138.333985 clk_jump=1 cnt=7490
+mono_us=80257963 wall_us=1796019768336398 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.008354 mono_dt=0.008367 wall_dt=138.334000 clk_jump=1 cnt=7585
+mono_us=80258424 wall_us=1796019768336859 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.008263 mono_dt=0.008259 wall_dt=138.333893 clk_jump=1 cnt=7617
+mono_us=80258594 wall_us=1796019768337029 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.008072 mono_dt=0.008076 wall_dt=138.333710 clk_jump=1 cnt=7613
+mono_us=80258932 wall_us=1796019768337367 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.008255 mono_dt=0.008262 wall_dt=138.333896 clk_jump=1 cnt=7600
+mono_us=80259134 wall_us=1796019768337569 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.008118 mono_dt=0.008116 wall_dt=138.333750 clk_jump=1 cnt=7495
+mono_us=80259466 wall_us=1796019768337901 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.008286 mono_dt=0.008291 wall_dt=138.333925 clk_jump=1 cnt=7611
+mono_us=80260587 wall_us=1796019768339022 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.008316 mono_dt=0.008323 wall_dt=138.333957 clk_jump=1 cnt=7633
+mono_us=80260941 wall_us=1796019768339376 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.008316 mono_dt=0.008323 wall_dt=138.333956 clk_jump=1 cnt=7629
+mono_us=80261129 wall_us=1796019768339565 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.008362 mono_dt=0.008365 wall_dt=138.333998 clk_jump=1 cnt=7563
+mono_us=80261486 wall_us=1796019768339921 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.008377 mono_dt=0.008373 wall_dt=138.334007 clk_jump=1 cnt=7586
+mono_us=80262931 wall_us=1796019768341366 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.008423 mono_dt=0.008428 wall_dt=138.334063 clk_jump=1 cnt=7629
+mono_us=80263125 wall_us=1796019768341560 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.008453 mono_dt=0.008449 wall_dt=138.334083 clk_jump=1 cnt=7629
+mono_us=80263478 wall_us=1796019768341914 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.008484 mono_dt=0.008477 wall_dt=138.334111 clk_jump=1 cnt=7542
+mono_us=80263668 wall_us=1796019768342103 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.008492 mono_dt=0.008492 wall_dt=138.334125 clk_jump=1 cnt=7562
+mono_us=80265424 wall_us=1796019768343859 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.009041 mono_dt=0.009037 wall_dt=138.334672 clk_jump=1 cnt=7616
+mono_us=80265595 wall_us=1796019768344031 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.008842 mono_dt=0.008843 wall_dt=138.334476 clk_jump=1 cnt=7613
+mono_us=80265780 wall_us=1796019768344215 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.008850 mono_dt=0.008851 wall_dt=138.334485 clk_jump=1 cnt=7590
+mono_us=80266134 wall_us=1796019768344569 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.008919 mono_dt=0.008913 wall_dt=138.334547 clk_jump=1 cnt=7551
+mono_us=265639795 wall_us=1796019953718230 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.320740 mono_dt=0.320730 wall_dt=0.320730 clk_jump=0 cnt=44474
+mono_us=265640127 wall_us=1796019953718562 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.320740 mono_dt=0.320721 wall_dt=0.320721 clk_jump=0 cnt=44469
+mono_us=265640453 wall_us=1796019953718888 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.320862 mono_dt=0.320876 wall_dt=0.320876 clk_jump=0 cnt=44437
+mono_us=265640959 wall_us=1796019953719394 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.321228 mono_dt=0.321210 wall_dt=0.321210 clk_jump=0 cnt=44356
+mono_us=265641105 wall_us=1796019953719540 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.321045 mono_dt=0.321036 wall_dt=0.321036 clk_jump=0 cnt=44359
+mono_us=265641475 wall_us=1796019953719910 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.321228 mono_dt=0.321232 wall_dt=0.321232 clk_jump=0 cnt=44287
+mono_us=265641658 wall_us=1796019953720093 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.321228 mono_dt=0.321232 wall_dt=0.321232 clk_jump=0 cnt=44440
+mono_us=265641996 wall_us=1796019953720431 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.321564 mono_dt=0.321558 wall_dt=0.321558 clk_jump=0 cnt=44472
+mono_us=265642292 wall_us=1796019953720727 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.321503 mono_dt=0.321516 wall_dt=0.321516 clk_jump=0 cnt=44464
+mono_us=265642468 wall_us=1796019953720903 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.321533 mono_dt=0.321532 wall_dt=0.321532 clk_jump=0 cnt=44434
+mono_us=265642679 wall_us=1796019953721114 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.321228 mono_dt=0.321233 wall_dt=0.321233 clk_jump=0 cnt=44320
+mono_us=265642902 wall_us=1796019953721337 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.321259 mono_dt=0.321284 wall_dt=0.321284 clk_jump=0 cnt=44454
+mono_us=265643128 wall_us=1796019953721563 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.321350 mono_dt=0.321334 wall_dt=0.321334 clk_jump=0 cnt=44494
+mono_us=265643453 wall_us=1796019953721888 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.321472 mono_dt=0.321463 wall_dt=0.321463 clk_jump=0 cnt=44490
+mono_us=265643640 wall_us=1796019953722075 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.321320 mono_dt=0.321309 wall_dt=0.321309 clk_jump=0 cnt=44401
+mono_us=265643806 wall_us=1796019953722241 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.321289 mono_dt=0.321303 wall_dt=0.321303 clk_jump=0 cnt=44434
+mono_us=265644217 wall_us=1796019953722652 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.321716 mono_dt=0.321704 wall_dt=0.321704 clk_jump=0 cnt=44494
+mono_us=265644393 wall_us=1796019953722828 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.321716 mono_dt=0.321712 wall_dt=0.321712 clk_jump=0 cnt=44494
+mono_us=265644576 wall_us=1796019953723011 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.321564 mono_dt=0.321572 wall_dt=0.321573 clk_jump=0 cnt=44389
+mono_us=265644909 wall_us=1796019953723344 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.321716 mono_dt=0.321734 wall_dt=0.321734 clk_jump=0 cnt=44421
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       # diag init role=hardware mono_us=19238267 wall_us=1796019876494770
+mono_us=19248563 wall_us=1796019876505066 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=25069556 wall_us=1796019882326059 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000534 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30814584 wall_us=1796019888071087 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000549 loss_before=1.000101 loss_after=0.000000 flag=1 mono_since_exchange_us=1000099 en_before=0
+mono_us=32810868 wall_us=1796019890067371 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000576 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=80428133 wall_us=1796020181265165 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.007195 mono_dt=0.007198 wall_dt=243.587728 clk_jump=1 cnt=7631
+mono_us=80428481 wall_us=1796020181265513 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.007370 mono_dt=0.007371 wall_dt=243.587899 clk_jump=1 cnt=7630
+mono_us=80431295 wall_us=1796020181268327 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.009857 mono_dt=0.009857 wall_dt=243.590386 clk_jump=1 cnt=7548
+mono_us=80431523 wall_us=1796020181268555 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.009727 mono_dt=0.009733 wall_dt=243.590262 clk_jump=1 cnt=7571
+mono_us=80433432 wall_us=1796020181270464 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.010628 mono_dt=0.010622 wall_dt=243.591150 clk_jump=1 cnt=7633
+mono_us=80433765 wall_us=1796020181270797 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.010780 mono_dt=0.010778 wall_dt=243.591307 clk_jump=1 cnt=7633
+mono_us=80433937 wall_us=1796020181270969 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.010605 mono_dt=0.010600 wall_dt=243.591129 clk_jump=1 cnt=7580
+mono_us=80434275 wall_us=1796020181271307 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.010582 mono_dt=0.010585 wall_dt=243.591114 clk_jump=1 cnt=7598
+mono_us=80435493 wall_us=1796020181272525 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.011009 mono_dt=0.011010 wall_dt=243.591539 clk_jump=1 cnt=7614
+mono_us=80435843 wall_us=1796020181272875 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.010994 mono_dt=0.011001 wall_dt=243.591529 clk_jump=1 cnt=7607
+mono_us=80436093 wall_us=1796020181273125 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.011063 mono_dt=0.011063 wall_dt=243.591592 clk_jump=1 cnt=7591
+mono_us=80436446 wall_us=1796020181273478 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.011261 mono_dt=0.011263 wall_dt=243.591792 clk_jump=1 cnt=7531
+mono_us=80436578 wall_us=1796020181273610 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.011047 mono_dt=0.011047 wall_dt=243.591576 clk_jump=1 cnt=7568
+mono_us=80436912 wall_us=1796020181273944 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.011215 mono_dt=0.011213 wall_dt=243.591742 clk_jump=1 cnt=7481
+mono_us=80437255 wall_us=1796020181274287 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.011238 mono_dt=0.011240 wall_dt=243.591769 clk_jump=1 cnt=7590
+mono_us=80437508 wall_us=1796020181274540 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.011200 mono_dt=0.011203 wall_dt=243.591732 clk_jump=1 cnt=7637
+mono_us=80437680 wall_us=1796020181274712 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.011200 mono_dt=0.011200 wall_dt=243.591729 clk_jump=1 cnt=7632
+mono_us=80438004 wall_us=1796020181275036 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.011200 mono_dt=0.011201 wall_dt=243.591730 clk_jump=1 cnt=7616
+mono_us=80438192 wall_us=1796020181275224 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.011208 mono_dt=0.011205 wall_dt=243.591734 clk_jump=1 cnt=7508
+mono_us=80438520 wall_us=1796020181275552 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.011185 mono_dt=0.011182 wall_dt=243.591711 clk_jump=1 cnt=7604
+                                                                                                                       # diag init role=hardware mono_us=19210485 wall_us=1796020289388182
+mono_us=19222294 wall_us=1796020289399991 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=25066338 wall_us=1796020295244035 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000618 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30810228 wall_us=1796020300987925 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000572 loss_before=1.000225 loss_after=0.000000 flag=1 mono_since_exchange_us=1000225 en_before=0
+mono_us=32800973 wall_us=1796020302978670 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000538 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=80679466 wall_us=1796020697150555 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.008812 mono_dt=0.008812 wall_dt=346.302203 clk_jump=1 cnt=7549
+mono_us=80679820 wall_us=1796020697150909 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.008858 mono_dt=0.008855 wall_dt=346.302247 clk_jump=1 cnt=7505
+mono_us=80680041 wall_us=1796020697151130 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.008904 mono_dt=0.008902 wall_dt=346.302294 clk_jump=1 cnt=7518
+mono_us=80680395 wall_us=1796020697151485 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.009109 mono_dt=0.009118 wall_dt=346.302509 clk_jump=1 cnt=7463
+mono_us=80680567 wall_us=1796020697151657 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.008957 mono_dt=0.008954 wall_dt=346.302347 clk_jump=1 cnt=7550
+mono_us=80681374 wall_us=1796020697152463 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.009132 mono_dt=0.009129 wall_dt=346.302521 clk_jump=1 cnt=7531
+mono_us=80681501 wall_us=1796020697152590 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.009087 mono_dt=0.009080 wall_dt=346.302473 clk_jump=1 cnt=7527
+mono_us=80681868 wall_us=1796020697152957 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.009262 mono_dt=0.009268 wall_dt=346.302660 clk_jump=1 cnt=7517
+mono_us=80682117 wall_us=1796020697153206 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.009171 mono_dt=0.009175 wall_dt=346.302568 clk_jump=1 cnt=7450
+mono_us=80682335 wall_us=1796020697153424 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.009216 mono_dt=0.009217 wall_dt=346.302608 clk_jump=1 cnt=7525
+mono_us=80683685 wall_us=1796020697154774 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.009560 mono_dt=0.009561 wall_dt=346.302953 clk_jump=1 cnt=7579
+mono_us=80683859 wall_us=1796020697154948 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.009552 mono_dt=0.009552 wall_dt=346.302945 clk_jump=1 cnt=7577
+mono_us=80684042 wall_us=1796020697155131 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.009361 mono_dt=0.009370 wall_dt=346.302762 clk_jump=1 cnt=7535
+mono_us=80684383 wall_us=1796020697155472 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.009537 mono_dt=0.009534 wall_dt=346.302927 clk_jump=1 cnt=7537
+mono_us=80685717 wall_us=1796020697156807 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.009552 mono_dt=0.009557 wall_dt=346.302950 clk_jump=1 cnt=7542
+mono_us=80686064 wall_us=1796020697157153 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.009727 mono_dt=0.009725 wall_dt=346.303117 clk_jump=1 cnt=7542
+mono_us=80686234 wall_us=1796020697157324 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.009560 mono_dt=0.009564 wall_dt=346.302956 clk_jump=1 cnt=7506
+mono_us=80686584 wall_us=1796020697157673 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.009743 mono_dt=0.009740 wall_dt=346.303131 clk_jump=1 cnt=7518
+mono_us=80687986 wall_us=1796020697159076 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.009270 mono_dt=0.009270 wall_dt=346.302662 clk_jump=1 cnt=7566
+mono_us=80688155 wall_us=1796020697159244 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.009254 mono_dt=0.009259 wall_dt=346.302651 clk_jump=1 cnt=7566
+                                                                                                                       # diag init role=hardware mono_us=19125449 wall_us=1796020869497448
+mono_us=19135784 wall_us=1796020869507783 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=19139770 wall_us=1796020869511769 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.009501 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=24992622 wall_us=1796020875364621 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000528 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30729905 wall_us=1796020881101904 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000570 loss_before=1.000298 loss_after=0.000000 flag=1 mono_since_exchange_us=1000298 en_before=0
+mono_us=32735092 wall_us=1796020883107091 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000568 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=80438558 wall_us=1796021045232671 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.008263 mono_dt=0.008264 wall_dt=114.430378 clk_jump=1 cnt=7420
+mono_us=80438875 wall_us=1796021045232988 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.008408 mono_dt=0.008411 wall_dt=114.430525 clk_jump=1 cnt=7420
+mono_us=80439058 wall_us=1796021045233170 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.008247 mono_dt=0.008249 wall_dt=114.430363 clk_jump=1 cnt=7417
+mono_us=80439245 wall_us=1796021045233358 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.008286 mono_dt=0.008283 wall_dt=114.430396 clk_jump=1 cnt=7417
+mono_us=80439584 wall_us=1796021045233697 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.008270 mono_dt=0.008275 wall_dt=114.430388 clk_jump=1 cnt=7412
+mono_us=80439763 wall_us=1796021045233875 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.008255 mono_dt=0.008260 wall_dt=114.430374 clk_jump=1 cnt=7412
+mono_us=80440116 wall_us=1796021045234228 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.008278 mono_dt=0.008280 wall_dt=114.430393 clk_jump=1 cnt=7415
+mono_us=80440843 wall_us=1796021045234956 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.008492 mono_dt=0.008493 wall_dt=114.430606 clk_jump=1 cnt=7392
+mono_us=80441025 wall_us=1796021045235137 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.008347 mono_dt=0.008345 wall_dt=114.430458 clk_jump=1 cnt=7390
+mono_us=80441207 wall_us=1796021045235319 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.008369 mono_dt=0.008364 wall_dt=114.430478 clk_jump=1 cnt=7389
+mono_us=80441564 wall_us=1796021045235676 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.008377 mono_dt=0.008377 wall_dt=114.430492 clk_jump=1 cnt=7389
+mono_us=80441737 wall_us=1796021045235849 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.008240 mono_dt=0.008241 wall_dt=114.430355 clk_jump=1 cnt=7390
+mono_us=80444068 wall_us=1796021045238180 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.009674 mono_dt=0.009683 wall_dt=114.431797 clk_jump=1 cnt=7421
+mono_us=80444247 wall_us=1796021045238359 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.009514 mono_dt=0.009515 wall_dt=114.431629 clk_jump=1 cnt=7420
+mono_us=80444742 wall_us=1796021045238855 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.009850 mono_dt=0.009851 wall_dt=114.431964 clk_jump=1 cnt=7420
+mono_us=80444916 wall_us=1796021045239028 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.009682 mono_dt=0.009680 wall_dt=114.431794 clk_jump=1 cnt=7421
+mono_us=80446319 wall_us=1796021045240431 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.009712 mono_dt=0.009713 wall_dt=114.431826 clk_jump=1 cnt=7417
+mono_us=80446485 wall_us=1796021045240597 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.009705 mono_dt=0.009705 wall_dt=114.431819 clk_jump=1 cnt=7417
+mono_us=80446653 wall_us=1796021045240766 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.009567 mono_dt=0.009562 wall_dt=114.431675 clk_jump=1 cnt=7417
+mono_us=80446988 wall_us=1796021045241101 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.009712 mono_dt=0.009718 wall_dt=114.431832 clk_jump=1 cnt=7417
+# diag init role=hardware mono_us=18858021 wall_us=1796021153078906
+mono_us=18868648 wall_us=1796021153089533 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=24695207 wall_us=1796021158916092 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000587 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30437888 wall_us=1796021164658773 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000570 loss_before=1.000055 loss_after=0.000000 flag=1 mono_since_exchange_us=1000055 en_before=0
+mono_us=32433334 wall_us=1796021166654219 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000534 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=80284270 wall_us=1796021664712565 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.005074 mono_dt=0.005069 wall_dt=450.212479 clk_jump=1 cnt=11749
+mono_us=80284437 wall_us=1796021664712732 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.004982 mono_dt=0.004986 wall_dt=450.212396 clk_jump=1 cnt=11736
+mono_us=80284650 wall_us=1796021664712945 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.004837 mono_dt=0.004840 wall_dt=450.212250 clk_jump=1 cnt=11746
+mono_us=80284937 wall_us=1796021664713232 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.004890 mono_dt=0.004889 wall_dt=450.212298 clk_jump=1 cnt=11752
+mono_us=80285298 wall_us=1796021664713593 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.004951 mono_dt=0.004954 wall_dt=450.212363 clk_jump=1 cnt=11750
+mono_us=80285476 wall_us=1796021664713771 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.004768 mono_dt=0.004772 wall_dt=450.212182 clk_jump=1 cnt=11738
+mono_us=80285651 wall_us=1796021664713946 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.004791 mono_dt=0.004793 wall_dt=450.212203 clk_jump=1 cnt=11742
+mono_us=80285955 wall_us=1796021664714250 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.004745 mono_dt=0.004748 wall_dt=450.212158 clk_jump=1 cnt=11737
+mono_us=80286129 wall_us=1796021664714424 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.004684 mono_dt=0.004692 wall_dt=450.212102 clk_jump=1 cnt=11724
+mono_us=80286306 wall_us=1796021664714601 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.004692 mono_dt=0.004695 wall_dt=450.212105 clk_jump=1 cnt=11753
+mono_us=80286544 wall_us=1796021664714839 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.004776 mono_dt=0.004775 wall_dt=450.212185 clk_jump=1 cnt=11751
+mono_us=80286772 wall_us=1796021664715067 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.004822 mono_dt=0.004830 wall_dt=450.212240 clk_jump=1 cnt=11748
+mono_us=80287112 wall_us=1796021664715407 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.004852 mono_dt=0.004852 wall_dt=450.212262 clk_jump=1 cnt=11743
+mono_us=80287319 wall_us=1796021664715614 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.004860 mono_dt=0.004854 wall_dt=450.212264 clk_jump=1 cnt=11728
+mono_us=80287674 wall_us=1796021664715969 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.005035 mono_dt=0.005035 wall_dt=450.212445 clk_jump=1 cnt=11743
+mono_us=80287872 wall_us=1796021664716167 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.004875 mono_dt=0.004874 wall_dt=450.212284 clk_jump=1 cnt=11743
+mono_us=80288060 wall_us=1796021664716354 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.004692 mono_dt=0.004695 wall_dt=450.212105 clk_jump=1 cnt=11742
+mono_us=80288421 wall_us=1796021664716716 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.004875 mono_dt=0.004887 wall_dt=450.212297 clk_jump=1 cnt=11721
+mono_us=80288629 wall_us=1796021664716924 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.004921 mono_dt=0.004924 wall_dt=450.212333 clk_jump=1 cnt=11736
+mono_us=80288978 wall_us=1796021664717273 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.005089 mono_dt=0.005094 wall_dt=450.212504 clk_jump=1 cnt=11750
+mono_us=100490542 wall_us=1796021684918837 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.132790 mono_dt=0.132779 wall_dt=0.132779 clk_jump=0 cnt=16031
+mono_us=100490887 wall_us=1796021684919182 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.132790 mono_dt=0.132780 wall_dt=0.132780 clk_jump=0 cnt=16029
+mono_us=100491064 wall_us=1796021684919359 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.132774 mono_dt=0.132777 wall_dt=0.132776 clk_jump=0 cnt=16017
+mono_us=100491241 wall_us=1796021684919536 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.132782 mono_dt=0.132781 wall_dt=0.132781 clk_jump=0 cnt=16021
+mono_us=100491564 wall_us=1796021684919858 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.132729 mono_dt=0.132729 wall_dt=0.132729 clk_jump=0 cnt=16016
+mono_us=100491740 wall_us=1796021684920035 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.132713 mono_dt=0.132720 wall_dt=0.132720 clk_jump=0 cnt=16003
+mono_us=100492070 wall_us=1796021684920364 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.132912 mono_dt=0.132906 wall_dt=0.132906 clk_jump=0 cnt=16032
+mono_us=100492130 wall_us=1796021684920425 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.132797 mono_dt=0.132800 wall_dt=0.132800 clk_jump=0 cnt=16030
+mono_us=100492479 wall_us=1796021684920774 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.132812 mono_dt=0.132811 wall_dt=0.132811 clk_jump=0 cnt=16027
+mono_us=100492656 wall_us=1796021684920951 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.132835 mono_dt=0.132840 wall_dt=0.132840 clk_jump=0 cnt=16022
+mono_us=100492834 wall_us=1796021684921128 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.132675 mono_dt=0.132679 wall_dt=0.132679 clk_jump=0 cnt=16007
+mono_us=100493196 wall_us=1796021684921491 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.132828 mono_dt=0.132820 wall_dt=0.132821 clk_jump=0 cnt=16022
+mono_us=100493345 wall_us=1796021684921640 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.133026 mono_dt=0.133021 wall_dt=0.133022 clk_jump=0 cnt=16022
+mono_us=100493713 wall_us=1796021684922008 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.133041 mono_dt=0.133043 wall_dt=0.133043 clk_jump=0 cnt=16021
+mono_us=100493893 wall_us=1796021684922188 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.133057 mono_dt=0.133058 wall_dt=0.133058 clk_jump=0 cnt=16000
+mono_us=100494248 wall_us=1796021684922543 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.133064 mono_dt=0.133066 wall_dt=0.133066 clk_jump=0 cnt=16015
+mono_us=100494526 wall_us=1796021684922821 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.133156 mono_dt=0.133150 wall_dt=0.133151 clk_jump=0 cnt=16029
+mono_us=100494728 wall_us=1796021684923022 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.133179 mono_dt=0.133171 wall_dt=0.133171 clk_jump=0 cnt=16029
+mono_us=100494930 wall_us=1796021684923225 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.133041 mono_dt=0.133044 wall_dt=0.133044 clk_jump=0 cnt=16016
+mono_us=100495353 wall_us=1796021684923648 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.133301 mono_dt=0.133297 wall_dt=0.133297 clk_jump=0 cnt=16026
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 # diag init role=hardware mono_us=19158325 wall_us=1796023347944171
+mono_us=19167727 wall_us=1796023347953572 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=25021502 wall_us=1796023353807348 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000580 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=30790556 wall_us=1796023359576402 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000551 loss_before=1.000229 loss_after=0.000000 flag=1 mono_since_exchange_us=1000227 en_before=0
+mono_us=32777648 wall_us=1796023361563494 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000572 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+                                                                                                                                                                                                                              # diag init role=hardware mono_us=19514682 wall_us=1796030618173795
+mono_us=19526234 wall_us=1796030618185346 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=25401198 wall_us=1796030624060311 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000580 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=31142091 wall_us=1796030629801203 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000578 loss_before=1.000530 loss_after=0.000000 flag=1 mono_since_exchange_us=1000531 en_before=0
+mono_us=33125894 wall_us=1796030631785007 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000576 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=171617356 wall_us=1796032917142594 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=2 rx_dt=0.008362 mono_dt=0.008355 wall_dt=2146.874481 clk_jump=1 cnt=18371
+mono_us=171617664 wall_us=1796032917142903 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=3 rx_dt=0.008499 mono_dt=0.008494 wall_dt=2146.874619 clk_jump=1 cnt=18360
+mono_us=171618006 wall_us=1796032917143245 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=4 rx_dt=0.008652 mono_dt=0.008663 wall_dt=2146.874789 clk_jump=1 cnt=18364
+mono_us=171618984 wall_us=1796032917144222 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=0 rx_dt=0.008652 mono_dt=0.008670 wall_dt=2146.874795 clk_jump=1 cnt=18331
+mono_us=171619313 wall_us=1796032917144551 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=1 rx_dt=0.008652 mono_dt=0.008651 wall_dt=2146.874776 clk_jump=1 cnt=18328
+mono_us=171619514 wall_us=1796032917144752 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=2 rx_dt=0.008530 mono_dt=0.008521 wall_dt=2146.874646 clk_jump=1 cnt=18321
+mono_us=171620362 wall_us=1796032917145600 source=HW-CAN event=RX_DT_SPIKE chan=2 motor=3 rx_dt=0.009201 mono_dt=0.009211 wall_dt=2146.875337 clk_jump=1 cnt=18324
+mono_us=171621796 wall_us=1796032917147034 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=0 rx_dt=0.009415 mono_dt=0.009415 wall_dt=2146.875540 clk_jump=1 cnt=18283
+mono_us=171622046 wall_us=1796032917147284 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=1 rx_dt=0.009338 mono_dt=0.009327 wall_dt=2146.875452 clk_jump=1 cnt=18280
+mono_us=171622227 wall_us=1796032917147466 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=2 rx_dt=0.009338 mono_dt=0.009354 wall_dt=2146.875480 clk_jump=1 cnt=18274
+mono_us=171622568 wall_us=1796032917147806 source=HW-CAN event=RX_DT_SPIKE chan=3 motor=3 rx_dt=0.009338 mono_dt=0.009349 wall_dt=2146.875475 clk_jump=1 cnt=18277
+mono_us=171623905 wall_us=1796032917149143 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=0 rx_dt=0.009369 mono_dt=0.009372 wall_dt=2146.875498 clk_jump=1 cnt=18303
+mono_us=171624112 wall_us=1796032917149350 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=1 rx_dt=0.009445 mono_dt=0.009439 wall_dt=2146.875564 clk_jump=1 cnt=18299
+mono_us=171624461 wall_us=1796032917149699 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=2 rx_dt=0.009460 mono_dt=0.009443 wall_dt=2146.875569 clk_jump=1 cnt=18292
+mono_us=171624786 wall_us=1796032917150024 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=3 rx_dt=0.009613 mono_dt=0.009610 wall_dt=2146.875736 clk_jump=1 cnt=18277
+mono_us=171624978 wall_us=1796032917150216 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=4 rx_dt=0.009445 mono_dt=0.009463 wall_dt=2146.875588 clk_jump=1 cnt=18266
+mono_us=171625280 wall_us=1796032917150518 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=5 rx_dt=0.009445 mono_dt=0.009453 wall_dt=2146.875579 clk_jump=1 cnt=18245
+mono_us=171625461 wall_us=1796032917150699 source=HW-CAN event=RX_DT_SPIKE chan=0 motor=6 rx_dt=0.009460 mono_dt=0.009469 wall_dt=2146.875594 clk_jump=1 cnt=18267
+mono_us=171625979 wall_us=1796032917151218 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=0 rx_dt=0.009109 mono_dt=0.009111 wall_dt=2146.875237 clk_jump=1 cnt=18379
+mono_us=171626270 wall_us=1796032917151509 source=HW-CAN event=RX_DT_SPIKE chan=1 motor=1 rx_dt=0.009094 mono_dt=0.009096 wall_dt=2146.875222 clk_jump=1 cnt=18379
+# diag init role=hardware mono_us=2475460694 wall_us=1796035220985932
+mono_us=2475463854 wall_us=1796035220989093 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000732 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=2475475983 wall_us=1796035221001221 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=2475478350 wall_us=1796035221003589 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475478351 wall_us=1796035221003589 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475478351 wall_us=1796035221003589 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475478352 wall_us=1796035221003590 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475478352 wall_us=1796035221003590 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475478352 wall_us=1796035221003590 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475478353 wall_us=1796035221003591 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475480150 wall_us=1796035221005388 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475480151 wall_us=1796035221005389 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475481949 wall_us=1796035221007188 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475481974 wall_us=1796035221007212 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475481975 wall_us=1796035221007213 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475481975 wall_us=1796035221007213 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475483794 wall_us=1796035221009033 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475483795 wall_us=1796035221009033 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475483796 wall_us=1796035221009034 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475483796 wall_us=1796035221009034 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.014893 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475487571 wall_us=1796035221012809 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.007812 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475487571 wall_us=1796035221012809 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.007812 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=2475487572 wall_us=1796035221012810 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.007812 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+# diag init role=hardware mono_us=3324173144 wall_us=1796036069698382
+mono_us=3324188221 wall_us=1796036069713459 source=HW-MAIN event=DRI_CONNECT_CHANGE old=0 new=1 err_flag_ch0=0 err_flag_ch1=0 err_flag_ch2=0 err_flag_ch3=0
+mono_us=3324190015 wall_us=1796036069715253 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=0 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324190016 wall_us=1796036069715254 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=1 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324190016 wall_us=1796036069715254 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=2 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324190016 wall_us=1796036069715255 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=3 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324190017 wall_us=1796036069715255 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=4 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324190017 wall_us=1796036069715255 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=5 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324190017 wall_us=1796036069715256 source=HW-MAIN event=MOTOR_ONLINE chan=0 motor=6 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324191772 wall_us=1796036069717010 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=0 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324191772 wall_us=1796036069717010 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=1 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324191772 wall_us=1796036069717011 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=2 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324191773 wall_us=1796036069717011 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=3 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324191796 wall_us=1796036069717034 source=HW-MAIN event=MOTOR_ONLINE chan=1 motor=4 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324193633 wall_us=1796036069718872 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=0 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324193634 wall_us=1796036069718872 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=1 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324193634 wall_us=1796036069718872 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=2 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324193635 wall_us=1796036069718873 source=HW-MAIN event=MOTOR_ONLINE chan=2 motor=3 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324195480 wall_us=1796036069720719 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=0 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324195481 wall_us=1796036069720719 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=1 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324195481 wall_us=1796036069720720 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=2 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3324195482 wall_us=1796036069720720 source=HW-MAIN event=MOTOR_ONLINE chan=3 motor=3 sys_dt=0.014648 offline_s=0.000000 loss_cnt=0.000000 en_cmd=0
+mono_us=3338477510 wall_us=1796036084002749 source=HW-MEM event=MEM_RECOVER role=HW sys_dt=0.000488 loss_before=0.000000 loss_after=0.000000 flag=0 mono_since_exchange_us=0 en_before=0
+mono_us=3481903512 wall_us=1796036227428751 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903513 wall_us=1796036227428751 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903513 wall_us=1796036227428751 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903514 wall_us=1796036227428752 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903514 wall_us=1796036227428752 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903514 wall_us=1796036227428752 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903514 wall_us=1796036227428752 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903515 wall_us=1796036227428753 source=HW-MAIN event=FINAL_EN_OFF chan=0 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903515 wall_us=1796036227428753 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903515 wall_us=1796036227428753 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903515 wall_us=1796036227428753 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903515 wall_us=1796036227428753 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903516 wall_us=1796036227428754 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903516 wall_us=1796036227428754 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903516 wall_us=1796036227428754 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903516 wall_us=1796036227428754 source=HW-MAIN event=FINAL_EN_OFF chan=1 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903517 wall_us=1796036227428755 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903517 wall_us=1796036227428755 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903517 wall_us=1796036227428755 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903517 wall_us=1796036227428756 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903518 wall_us=1796036227428756 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903518 wall_us=1796036227428756 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903518 wall_us=1796036227428756 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903519 wall_us=1796036227428757 source=HW-MAIN event=FINAL_EN_OFF chan=2 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903519 wall_us=1796036227428757 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=0 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903519 wall_us=1796036227428757 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=1 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903519 wall_us=1796036227428757 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=2 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903520 wall_us=1796036227428758 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=3 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=1 fb_err_flag=0
+mono_us=3481903520 wall_us=1796036227428758 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=4 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903520 wall_us=1796036227428758 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=5 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903520 wall_us=1796036227428758 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=6 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3481903521 wall_us=1796036227428759 source=HW-MAIN event=FINAL_EN_OFF chan=3 motor=7 en_cmd=0 control_en=0 mem_connect=1 dri_connect=1 force_protect=0 fb_connect=0 fb_err_flag=0
+mono_us=3507028409 wall_us=1796036252553648 source=HW-MEM event=MEM_TIMEOUT role=HW sys_dt=0.000732 loss_before=1.000488 loss_after=0.000000 flag=1 mono_since_exchange_us=1000459 en_before=0
