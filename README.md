@@ -52,12 +52,12 @@ v1.3 资料位于仓库根目录下的 `v1.3_*` 文件夹。v1.3 资料包含结
 
 | 资料 | v1.3 目录 | 原版对应位置 |
 | --- | --- | --- |
-| 物料清单 | [v1.3_BOM表](v1.3_BOM表/) | [BOM表](BOM表/) |
-| 三维模型与工程图 | [v1.3_三维模型](v1.3_三维模型/) | [三维模型](三维模型/) |
-| 下位机代码 | [v1.3_下位机代码](v1.3_下位机代码/) | [下位机代码](下位机代码/) |
-| 电气接线图 | [v1.3_硬件接线图](v1.3_硬件接线图/) | [硬件接线图](硬件接线图/) |
-| 电路板资料 | [v1.3_硬件电路板开源资料](v1.3_硬件电路板开源资料/) | [硬件电路板开源资料](硬件电路板开源资料/) |
-| 稳定版程序与参数 | [v1.3_稳定版本](v1.3_稳定版本/) | [稳定版本](稳定版本/) |
+| 物料清单 | [v1.3_BOM表](v1.3_BOM表/) | [v1.0_BOM表](v1.0_BOM表/) |
+| 三维模型与工程图 | [v1.3_三维模型](v1.3_三维模型/) | [v1.0_三维模型](v1.0_三维模型/) |
+| 下位机代码 | [v1.3_下位机代码](v1.3_下位机代码/) | [v1.0_下位机代码](v1.0_下位机代码/) |
+| 电气接线图 | [v1.3_硬件接线图](v1.3_硬件接线图/) | [v1.0_硬件接线图](v1.0_硬件接线图/) |
+| 电路板资料 | [v1.3_硬件电路板开源资料](v1.3_硬件电路板开源资料/) | [v1.0_硬件电路板开源资料](v1.0_硬件电路板开源资料/) |
+| 稳定版程序与参数 | [v1.3_稳定版本](v1.3_稳定版本/) | [v1.0_稳定版本](v1.0_稳定版本/) |
 | 使用说明与技术文档 | [v1.3_使用说明及技术文档](v1.3_使用说明及技术文档/) | [原版技术文档](#原版技术文档) |
 
 **资产校验**
@@ -244,27 +244,27 @@ bash run_sim.sh Mini                 # 启动控制（另开可视化时加 --no
 
 ## 原版资料与使用指南
 
-原版资料包含 Tinker 稳定版程序、OmniBotCtrl 训练工程和 OmniBotHmi 上位机。
+原版资料位于仓库根目录下的 `v1.0_*` 文件夹，包含 Tinker 稳定版程序、OmniBotCtrl 训练工程和 OmniBotHmi 上位机。
 
 ### 原版仓库结构
 
 ```
 MiniLoong/
-├── 三维模型/                 # 机械：STEP 总装 + 网盘链接
-├── 硬件电路板开源资料/        # 电气：PcbDoc 与板级 BOM
-├── 硬件接线图/               # 整机接线图
-├── BOM表/                    # 采购清单 PDF
-├── 下位机代码/               # 硬件抽象层
+├── v1.0_三维模型/                 # 机械：STEP 总装 + 网盘链接
+├── v1.0_硬件电路板开源资料/        # 电气：PcbDoc 与板级 BOM
+├── v1.0_硬件接线图/               # 整机接线图
+├── v1.0_BOM表/                    # 采购清单 PDF
+├── v1.0_下位机代码/               # 硬件抽象层
 │   └── Linux/
 │       ├── control_task2/    # 控制主程序（Param_Lite14/Taitan14/Tinker14 参数组）
 │       └── lib_files/        # 依赖库
-├── 上位机/                   # 上位接口层
+├── v1.0_上位机/                   # 上位接口层
 │   └── OmniBotHmi/           # OCU 参数、标定参考图
-├── 训练代码/                 # 运动控制层
+├── v1.0_训练代码/                 # 运动控制层
 │   └── OmniBotCtrl/          # 训练 / sim2sim / 策略导出
-├── 稳定版本/                 # 已编译可执行成品
+├── v1.0_稳定版本/                 # 已编译可执行成品
 │   └── V1.0/Tinker/          # control / hardware / mission / navigation + Model + Param
-├── RL_Boy_image/             # README 配图
+├── v1.0_RL_Boy_image/             # README 配图
 └── LICENSE                   # Apache-2.0
 ```
 
@@ -272,9 +272,9 @@ MiniLoong/
 
 | 层 | 目录 | 运行位置 | 职责 |
 | --- | --- | --- | --- |
-| 运动控制 | `训练代码/OmniBotCtrl` | PC（训练）/ 板载（推理） | 策略训练、sim2sim 验证、模型导出 |
-| 硬件抽象 | `下位机代码/Linux` + `稳定版本` | 板载 Linux（Odroid / Jetson 等） | 关节 CAN 收发、IMU 读取、状态上报 |
-| 上位接口 | `上位机/OmniBotHmi` | 手机 / PC | 遥控指令下发、参数配置、状态可视化 |
+| 运动控制 | `v1.0_训练代码/OmniBotCtrl` | PC（训练）/ 板载（推理） | 策略训练、sim2sim 验证、模型导出 |
+| 硬件抽象 | `v1.0_下位机代码/Linux` + `v1.0_稳定版本` | 板载 Linux（Odroid / Jetson 等） | 关节 CAN 收发、IMU 读取、状态上报 |
+| 上位接口 | `v1.0_上位机/OmniBotHmi` | 手机 / PC | 遥控指令下发、参数配置、状态可视化 |
 
 ---
 
@@ -287,7 +287,7 @@ MiniLoong/
 ```bash
 # 1. 克隆
 git clone https://gitcode.com/openloong/MiniLoong.git
-cd MiniLoong/训练代码/OmniBotCtrl
+cd MiniLoong/v1.0_训练代码/OmniBotCtrl
 
 # 2. 依赖
 conda create -n miniloong python=3.8 -y && conda activate miniloong
@@ -312,7 +312,7 @@ python sim2sim_tinker.py --load_model ./modelt.pt --terrain
 
 ```bash
 # 1. 上传稳定版可执行与参数到板子（WinSCP 或 scp 均可）
-scp -r 稳定版本/V1.0/Tinker/* odroid@<板子IP>:/home/odroid/Tinker/
+scp -r v1.0_稳定版本/V1.0/Tinker/* odroid@<板子IP>:/home/odroid/Tinker/
 
 # 2. 在板子上自启动（写入 rc.local）
 ```
@@ -330,7 +330,7 @@ sleep 1
 #### 路线 C：训练自己的策略
 
 ```bash
-cd 训练代码/OmniBotCtrl
+cd v1.0_训练代码/OmniBotCtrl
 
 # 1. 训练（需 Isaac Gym + NVIDIA GPU）
 #    先在 global_config.py 设置 ROBOT_SEL / GAIT_SEL
@@ -350,16 +350,16 @@ python pt2tvm.py      # → TVM 可执行库
 
 | 资料 | 位置 | 说明 |
 | --- | --- | --- |
-| 整机三维模型 | `三维模型/整机下半身 - urdf全自由度.STEP` | 下半身全自由度 STEP |
-| 完整模型网盘 | `三维模型/三维模型百度云下载地址.txt` | 含上半身与打印件 |
-| 采购清单 | `BOM表/RL_Boy.pdf` | 完整 BOM，含型号与价格 |
-| 主板 / 调试板 / 下载板 / ExtCAN / 电源板 | `硬件电路板开源资料/*.PcbDoc` | 原理图与 PCB |
-| 板级物料 | `硬件电路板开源资料/*.xls` | corev1 / corev2 / debugV2 / extcan |
-| 整机接线图 | `硬件接线图/硬件接线图.png` | 电源与 CAN 走线 |
+| 整机三维模型 | `v1.0_三维模型/整机下半身 - urdf全自由度.STEP` | 下半身全自由度 STEP |
+| 完整模型网盘 | `v1.0_三维模型/三维模型百度云下载地址.txt` | 含上半身与打印件 |
+| 采购清单 | `v1.0_BOM表/RL_Boy.pdf` | 完整 BOM，含型号与价格 |
+| 主板 / 调试板 / 下载板 / ExtCAN / 电源板 | `v1.0_硬件电路板开源资料/*.PcbDoc` | 原理图与 PCB |
+| 板级物料 | `v1.0_硬件电路板开源资料/*.xls` | corev1 / corev2 / debugV2 / extcan |
+| 整机接线图 | `v1.0_硬件接线图/硬件接线图.png` | 电源与 CAN 走线 |
 
-<img src="硬件接线图/硬件接线图.png" width="720" alt="硬件接线图">
+<img src="v1.0_硬件接线图/硬件接线图.png" width="720" alt="硬件接线图">
 
-整机 BOM 以 3D 打印件与碳纤维板为主，便于 DIY 与加工。主要器件（完整清单见 `BOM表/RL_Boy.pdf`）：
+整机 BOM 以 3D 打印件与碳纤维板为主，便于 DIY 与加工。主要器件（完整清单见 `v1.0_BOM表/RL_Boy.pdf`）：
 
 | 器件 | 型号 / 规格 | 数量 | 单价（元） |
 | --- | --- | --- | --- |
@@ -421,8 +421,8 @@ python pt2tvm.py      # → TVM 可执行库
 
 通过 USB 连接 Core 与 ExtCAN 板，按配置图勾选电机反向与电机型号，各电机用达妙上位机单独写入 CAN_ID。
 
-- HMI Core 配置参考：<img src="RL_Boy_image/3.png" width="420" alt="HMI Core 配置">
-- HMI ExtCAN 配置参考：<img src="RL_Boy_image/4.png" width="420" alt="HMI ExtCAN 配置">
+- HMI Core 配置参考：<img src="v1.0_RL_Boy_image/3.png" width="420" alt="HMI Core 配置">
+- HMI ExtCAN 配置参考：<img src="v1.0_RL_Boy_image/4.png" width="420" alt="HMI ExtCAN 配置">
 
 #### 固件升级
 
@@ -436,7 +436,7 @@ python pt2tvm.py      # → TVM 可执行库
 
 1. **`global_config.py` 的 `PLAY_DIR` 是作者本机绝对路径**，训练回放前必须改成自己的 checkpoint 路径。
 2. **仓库未附 `modelt.pt`**，仿真前需确认权重来源（见路线 A 的 TODO）。
-3. **图片外链依赖上游 GitHub 仓库**：本仓库已提供 `RL_Boy_image/`，README 请使用本地相对路径，避免上游变动导致图片失效。
+3. **图片外链依赖上游 GitHub 仓库**：本仓库已提供 `v1.0_RL_Boy_image/`，README 请使用本地相对路径，避免上游变动导致图片失效。
 4. **`update1.sh` / `update2.sh` 含明文 IP 与密码**，仅作示例，请勿直接用于生产网络。
 5. 仓库内混有 `__pycache__`、`MUJOCO_LOG.TXT`、`wandb/` 等运行产物，可按需清理。
 
