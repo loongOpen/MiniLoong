@@ -33,7 +33,7 @@
 ```
 MiniLoong_v1.3.0.zip
 sha256: f39c11812f0b725e1904d43f93e5dd425b37a5cb30903b403f3238a7034eb410
-size:   377.6 MB
+size:   441.7 MB
 ```
 
 > ⚠️ 机械 / 电气大文件只随 Release 资产分发，`git clone` 拿不到完整资料。需要实物复刻请下载上面的 zip。
