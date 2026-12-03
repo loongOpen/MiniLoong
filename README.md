@@ -1,6 +1,6 @@
 # MiniLoong · 青龙 Mini 
 
-> 全栈开源的小型人形机器人：22 自由度、80cm 身高，跑得通端到端 RL 步态 + VLA 操作，整机以 3D 打印件与碳纤维板为主，适合教育与二次开发。
+> 全栈开源的小型人形机器人：20 自由度、80cm 身高，跑得通端到端 RL 步态 + VLA 操作，整机以 3D 打印件与碳纤维板为主，适合教育与二次开发。
 
 [![Version](https://img.shields.io/badge/version-v1.3.0-red)](https://gitcode.com/openloong/MiniLoong/releases)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
